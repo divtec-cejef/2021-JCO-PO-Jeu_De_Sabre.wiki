@@ -6,7 +6,7 @@
 4. Tracker un objet en 2D => Tracker un objet en 3D
 5. Tracker un objet en 3D => Gérer une hitbox
 6. Tracker la rotation de l'objet => Récupérer la vitesse
-7. Récupérer la vitesse => Récupérer l'accéleration
+7. Récupérer la vitesse => Récupérer l'accélération
 8. Gérer une hitbox => Gérer une collision
 9. Gérer une collision => Déclencher une action
 10. Détecter l'appui d'un bouton => Déclencher une action
@@ -17,7 +17,7 @@
 15. Lier les mouvements du PS Move au joueur => Ajouter le sabre au joueur
 16. Ajouter le sabre au joueur => Créer les déplacements du sabre avec le PS Move
 17. Créer les déplacements du sabre avec le PS Move => Définir les attaques
-18. Définir les attaques => Parer, Equiver, Endurance
+18. Définir les attaques => Parer, Esquiver, Endurance
 19. Définir la parade => Permettre les étourdissements
 20. Définir l'esquive => Permettre les esquives
 21. Gérer l'énergie => Gérer les attaques et les parades
