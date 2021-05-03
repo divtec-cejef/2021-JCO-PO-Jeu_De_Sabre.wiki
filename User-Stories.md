@@ -52,13 +52,13 @@
 
    Afin de jouer sur une carte
 ***
-10.En tant que Joueur
+10. En tant que Joueur
 
    J'aimerais un HUD
 
    Afin d'afficher les informations du jeu
 ***
-11.En tant que joueur 
+11. En tant que joueur 
 
    J'aimerais un adversaire
 
