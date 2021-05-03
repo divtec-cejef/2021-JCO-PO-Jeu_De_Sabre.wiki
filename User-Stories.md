@@ -1,8 +1,8 @@
 1. En tant que Joueur
 
-   J'aimerais pouvoir lancer une partie
+   J'aimerais avoir une animation au début du jeu
 
-   Afin de jouer
+   Afin de lancer le jeu
 ***
 2. En tant que joueur 
 
@@ -75,8 +75,12 @@
    J'aimerais un adversaire
 
    Afin de pouvoir jouer contre un ami
+***
+14. En tant que Joueur
 
+    J'aimerais un écran de fin
 
+    Afin de savoir qui à gagné
 
 
 
