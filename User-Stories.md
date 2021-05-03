@@ -2,7 +2,7 @@
 
    J'aimerais pouvoir lancer une partie
 
-   Afin de passer un bon moment entre amis ahahah C'EST RIGOLO
+   Afin de jouer
 ***
 2. En tant que Joueur
 
