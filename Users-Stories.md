@@ -1,3 +1,3 @@
-# User Stories 
+# Listes des Users Stories relatives au projet
 
 
