@@ -48,7 +48,21 @@
 ***
 9. En tant que Joueur
 
-   J'aimerais 
+   J'aimerais une map
+
+   Afin de jouer sur une carte
+***
+10.En tant que Joueur
+
+   J'aimerais un HUD
+
+   Afin d'afficher les informations du jeu
+***
+11.En tant que joueur 
+
+   J'aimerais un adversaire
+
+   Afin de pouvoir jouer contre un ami
 
 
 
