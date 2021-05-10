@@ -14,5 +14,8 @@ Suivi le tuto ci-joint :
 
 # Connecter les PS Move
 
+Suivi le tuto ci-joint :
+https://www.youtube.com/watch?v=EZ6J2hoJR9k
+
 
 # Configurer les PS Move
