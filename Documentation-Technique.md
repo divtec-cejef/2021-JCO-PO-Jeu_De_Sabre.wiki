@@ -17,5 +17,12 @@ Suivi le tuto ci-joint :
 Suivi le tuto ci-joint :
 https://www.youtube.com/watch?v=EZ6J2hoJR9k
 
+- Utiliser le GitHub suivant : https://github.com/thp/psmoveapi/
+- copier lib dans bin
+- dans le cmd exécuter en tant qu'admin aller dans le fichier bin 
+- exécuter psmove.exe
+- connecter le PS move puis écrire psmove.exe pair
+- débrancher la manette et appuyer sur le bouton PlayStation et attendez que la led soit complètement rouge
+
 
 # Configurer les PS Move
