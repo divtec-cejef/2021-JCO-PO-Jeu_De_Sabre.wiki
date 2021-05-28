@@ -18,20 +18,21 @@ Télécharger le fichier [PSMove API](https://www.youtube.com/redirect?event=vid
 
 Ce lien est aussi trouvable dans la description de [cette vidéo](https://www.youtube.com/watch?v=EZ6J2hoJR9k&t=101s)*
 
-Appairer les manettes : 
+Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip)
+
+## Appairer les manettes : 
 1. Décompresser le fichier _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
 2. Se rendre dans le répertoire **lib** et copier tout son contenu
 3. Coller tout les fichiers dans le répertoire **bin**
 4. Ouvrir l'invité de commande en _Administrateur_
 5. Se déplacer jusque dans le répertoire **bin** de _psmoveapi-4.0.8-windows-msvc2017-x64_
 6. Brancher le PSMove à l'ordinateur à l'aide d'un câble Mini-USB
+7. Dans l'invité de commande, taper psmove.exe
+8. Toujours dans l'invité de commande, taper psmove.exe pair
+9. Après quelques secondes, débrancher le psmove 
+10. Appuyer sur le bouton PlayStation de la manette afin de faire clignoter la led
+11. Dès que la LED s'éteint, cliquer à nouveau sur le bouton PlayStation
+12. Après un certain temps, la LED devrait rester active, cela signifie que la manette est bien appairée à l'ordinateur
+13. L'invité de commande et le câble ne sont plus d'aucune utilité
 
-
-
-- dans le cmd exécuter en tant qu'admin aller dans le fichier bin 
-- exécuter psmove.exe
-- connecter le PS move puis écrire psmove.exe pair
-- débrancher la manette et appuyer sur le bouton PlayStation et attendez que la led soit complètement rouge
-
-
-# Configurer les PS Move
+## Tester les manettes 
