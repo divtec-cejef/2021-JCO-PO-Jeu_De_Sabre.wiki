@@ -58,5 +58,10 @@ Après avoir connecté la manette et vérifié que tout fonctionne correctement,
 
 ## Création de la scene 
 
-Une fois dans l'éditeur Unity, 
+Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre permettant d'agir sur le _jeu_. Dans ce tutoriel, nous n'allons pas en utiliser beaucoup mais retenez l'emplacement et l'utilité des onglets suivant : 
+* _Scene_ : Sûrement le premier onglet que vous avez remarqué, il se trouve au **centre** de l'éditeur, ce dernier permet d'agir en 3D sur tout les objets contenu dans le jeu.
+* _Hierarchy_ : Il se trouve sur la **gauche** de l'éditeur, il permet notamment de gérer tout ce qui se trouve dans la Scene
+* _Inspector_ : Il se trouve sur la **droite** de l'éditeur. Par défaut il est vide, mais dès lors qu'un objet est sélectionné, il affiche tout un tas d'information le concernant.
+* _Project_ : Il se trouve en **bas** de l'éditeur. Il est utilisé pour gérer les fichiers liés au projet et son arborescence
+
 
