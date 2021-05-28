@@ -25,9 +25,7 @@ Suivi le tuto ci-joint :
 
 # Connecter le PSMove
 
-Télécharger le fichier [PSMove API](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa2dzdmVPc1BJUFhKWTlxZUtQbldWUnZMaUpmQXxBQ3Jtc0ttREl6RlJjLTdrZTh6eWdNaG1RM25qR0Q2YVFmNzdNOUtSNVFxbk5wUTAzTG54QmNod2p0QXcydVdIcmZFYWVjNnlBVGdJWWxJXzR3ejA0M0Q5WDZDM2w5Q0FFSVVVVzM3cDRMelhUejNjYlBpQXJIZw&q=https%3A%2F%2Fgithub.com%2Fthp%2Fpsmoveapi%2Freleases%2Fdownload%2F4.0.8%2Fpsmoveapi-4.0.8-windows-msvc2017-x64.zip)
-
-Ce lien est aussi trouvable dans la description de [cette vidéo](https://www.youtube.com/watch?v=EZ6J2hoJR9k&t=101s)*
+Télécharger le fichier [PSMove API](https://github.com/thp/psmoveapi/releases/download/4.0.8/psmoveapi-4.0.8-windows-msvc2017-x64.zip)*
 
 Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip)**
 
@@ -57,6 +55,10 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 8. Vous pourrez ensuite tester les différents capteurs de la manette
 
 Si tout fonctionne bien, la partie suivante peut commencer
+
+*https://github.com/thp/psmoveapi/releases/download/4.0.8/psmoveapi-4.0.8-windows-msvc2017-x64.zip
+
+**https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip
 
 # Orientation du sabre sur Unity
 
