@@ -18,7 +18,7 @@ Télécharger le fichier [PSMove API](https://www.youtube.com/redirect?event=vid
 
 Ce lien est aussi trouvable dans la description de [cette vidéo](https://www.youtube.com/watch?v=EZ6J2hoJR9k&t=101s)*
 
-Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip)
+Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip)**
 
 ## Appairer les manettes : 
 1. Décompresser le fichier _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
@@ -36,3 +36,15 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 13. L'invité de commande et le câble ne sont plus d'aucune utilité
 
 ## Tester les manettes 
+1. Décompresser le fichier _PSMoveService_0.9_alpha9.0.1.zip_
+2. Se rendre dans le répertoire bin de _PSMoveService_0.9_alpha9.0.1_
+3. Executer **PSMoveServiceAdmin.exe**
+4. Executer **PSMoveConfigTool**
+5. Dans la fenêtre qui vient d'apparaitre, cliquer sur Connect
+6. Pour tester le fonctionnement de la manette, cliquer sur Controller Settings. Si la manette n'apparait pas, redémarrer l'ordinateur et réessayer
+7. Cliquer sur Controller Tests
+8. Vous pourrez ensuite tester les différents capteurs de la manette
+
+Si tout fonctionne bien, la partie suivante peut commencer
+
+
