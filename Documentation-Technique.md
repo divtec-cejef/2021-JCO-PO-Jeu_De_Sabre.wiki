@@ -12,7 +12,7 @@ Suivi le tuto ci-joint :
 
 *https://unity3d.com/fr/get-unity/download
 
-# Connecter les PS Move
+# Connecter le PSMove
 
 Télécharger le fichier [PSMove API](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa2dzdmVPc1BJUFhKWTlxZUtQbldWUnZMaUpmQXxBQ3Jtc0ttREl6RlJjLTdrZTh6eWdNaG1RM25qR0Q2YVFmNzdNOUtSNVFxbk5wUTAzTG54QmNod2p0QXcydVdIcmZFYWVjNnlBVGdJWWxJXzR3ejA0M0Q5WDZDM2w5Q0FFSVVVVzM3cDRMelhUejNjYlBpQXJIZw&q=https%3A%2F%2Fgithub.com%2Fthp%2Fpsmoveapi%2Freleases%2Fdownload%2F4.0.8%2Fpsmoveapi-4.0.8-windows-msvc2017-x64.zip)
 
@@ -47,4 +47,16 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 
 Si tout fonctionne bien, la partie suivante peut commencer
 
+# Orientation du sabre sur Unity
+
+Après avoir connecté la manette et vérifié que tout fonctionne correctement, la partie sur le déplacement du sabre peut commencer
+
+## Création du projet
+
+1. Lancer Unity Hub
+2. Créer un nouveau projet 3D en utilisant la version d'Unity précédemment installé
+
+## Création de la scene 
+
+Une fois dans l'éditeur Unity, 
 
