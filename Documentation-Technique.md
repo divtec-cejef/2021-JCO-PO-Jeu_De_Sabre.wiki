@@ -1,3 +1,14 @@
+# Matériel/Logiciel nécessaire 
+* Une manette PSMove
+* Une chargeur PSMove
+* Un câble Mini-USB
+* Un ordinateur avec les permissions administrateurs
+* Un écran
+* Un clavier
+* Une souris
+* Une connexion à Internet
+
+
 # Installer Unity
 Suivi le tuto ci-joint :
 
