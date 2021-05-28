@@ -64,4 +64,8 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 * _Inspector_ : Il se trouve sur la **droite** de l'éditeur. Par défaut il est vide, mais dès lors qu'un objet est sélectionné, il affiche tout un tas d'information le concernant.
 * _Project_ : Il se trouve en **bas** de l'éditeur. Il est utilisé pour gérer les fichiers liés au projet et son arborescence
 
+Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuvent être posés.
+
+1. Dans Hierarchy, sélectioner Main Camera, et dans l'inspecteur, modifier sa position et sa rotation à 0.
+2. 
 
