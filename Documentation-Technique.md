@@ -83,10 +83,11 @@ Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuve
 2. De nouveau dans la Hierarchy , appuyez sur clique droit  puis nouveau 3D Object et sélectionnez le cube.
 3. Placé le devant la camera de manière à qu'il soit pleinement visible par celle-ci.
 4. Retournez dans la Hierarchy et sélectionnez le cube.
-5. Un onglet inspector devrait s'ouvrir à gauche de l'écran. Appuyez sur **Add Component**.
+5. Un onglet Inspector. Appuyez sur **Add Component**.
 6. Sélectionnez ensuite le Component **New Script**.
 7. Nommez le PSMove.
 8. Copiez ensuite le code du fichier suivant : 
 
+9. 
 
 
