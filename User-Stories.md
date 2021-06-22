@@ -54,27 +54,27 @@
 ***
 10. En tant que Joueur 
 
-   J'aimerais des déplacements automatiques
+    J'aimerais des déplacements automatiques
 
-   Afin de voir correctement le jeu
+    Afin de voir correctement le jeu
 ***
 11. En tant que Joueur
 
-   J'aimerais une map
+    J'aimerais une map
 
-   Afin de jouer sur une carte
+    Afin de jouer sur une carte
 ***
 12. En tant que Joueur
 
-   J'aimerais un HUD
+    J'aimerais un HUD
 
-   Afin d'afficher les informations du jeu
+    Afin d'afficher les informations du jeu
 ***
 13. En tant que joueur 
 
-   J'aimerais un adversaire
+    J'aimerais un adversaire
 
-   Afin de pouvoir jouer contre un ami
+    Afin de pouvoir jouer contre un ami
 ***
 14. En tant que Joueur
 
