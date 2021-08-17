@@ -34,7 +34,7 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 2. Se rendre dans le répertoire **lib** et copier tout son contenu
 3. Coller tout les fichiers dans le répertoire **bin**
 4. Ouvrir l'invité de commande en _Administrateur_
-5. Dans l'invité de commande, se déplacer jusque dans le répertoire **bin** de _psmoveapi-4.0.8-windows-msvc2017-x64_
+5. Dans l'invité de commande, se déplacer jusque dans le répertoire **bin** de _psmoveapi-4.0.8-windows-msvc2017-x64_ (cd psmoveapi-4.0.8-windows-msvc2017-x64/bin)
 6. Brancher le PSMove à l'ordinateur à l'aide d'un câble Mini-USB
 7. Dans l'invité de commande, taper psmove.exe
 8. Toujours dans l'invité de commande, taper psmove.exe pair
