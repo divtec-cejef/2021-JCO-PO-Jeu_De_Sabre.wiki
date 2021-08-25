@@ -1,6 +1,6 @@
 # Problème liés au PsMove
  
-### Description du problème
+## Description du problème
 * Impossible de connecter les PsMove.
 ### Cause
 * Cause pour l'instant inconnue.
@@ -8,7 +8,7 @@
 * Redémarrer le Pc puis reconnecter le PsMove.
 
 
-### Description du problème
+## Description du problème
 
 * Les PsMove se désaxent continuellement.
 ### Cause
@@ -20,7 +20,7 @@
 
 # Problème de gameplay
 
-### Description du problème
+## Description du problème
 * La vitesse de recharge de la jauge d'énergie et de la parade se recharge très rapidement. 
 ### Cause
 * La vitesse se calque sur le nombre de FPS du jeu.
@@ -30,7 +30,7 @@
 
 # Problème matériel
 
-### Description du problème
+## Description du problème
 * Le jeu tourne à 10 fps se qui rend les mouvements du PsMove moins fluides.
 ### Cause
 * Le NUC utilisé n'est pas suffisamment performant.
