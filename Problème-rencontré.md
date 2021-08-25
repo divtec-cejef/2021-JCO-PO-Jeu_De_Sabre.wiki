@@ -1,4 +1,4 @@
-**# Problème liés au PsMove**
+# Problème liés au PsMove
  
 ### Description du problème
 * Impossible de connecter les PsMove.
@@ -18,7 +18,7 @@
 * Atténuation du désaxage en appliquant des valeurs inverses.
 
 
-**# Problème de gameplay**
+# Problème de gameplay
 
 ### Description du problème
 * La vitesse de recharge de la jauge d'énergie et de la parade se recharge très rapidement. 
@@ -28,7 +28,7 @@
 * Utilisation d'une valeur fixe prédéfinie récupérée par un calcul renvoyant une valeur immuable.
 
 
-**# Problème matériel**
+# Problème matériel
 
 ### Description du problème
 * Le jeu tourne à 10 fps se qui rend les mouvements du PsMove moins fluides.
