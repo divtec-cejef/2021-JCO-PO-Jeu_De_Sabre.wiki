@@ -1,15 +1,15 @@
 # Problème liés au PsMove
 ## Impossible de connecter les PsMove 
-###definition du problème
+### definition du problème
 Lorsque l'on essaye de connecter un deuxième PsMove au pc, il arrive qu'il ne se connecte pas au pc
-###Resolution
+### Resolution
 Redémarrer le Pc puis reconnecter le PsMove 
 
 
 ## Décalage de calibration
-###definition du problème
+### definition du problème
 Le gyroscope du PsMove le fait tourné vers la droite se désaxe continuellement complètement le sabre en jeu 
-###Resolution
+### Resolution
 1. Création d'un bouton qui recalibre le sabre a sa position de base.
 2. Atténuation du désaxage en appliquant des valeurs inverses 
 
