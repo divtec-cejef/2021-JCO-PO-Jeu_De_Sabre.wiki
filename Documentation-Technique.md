@@ -134,6 +134,10 @@ rendre le sabre fixe, lors de la collision avec un autre sabre lautre jouer perd
 
 mettre des fx sur le sabre pendant la parade, une trainée sur les mouvements, 
 
+# Utiliser les cameras
+
+recuperer les  valeurs de la camera, les implementer sur unity, reduire les actions
+
 # Déplacer les joueur lors de l'attaque
 
 faire que les deux joueur reste a la meme distance toutes en les faisant se tourner autour d'un axe définit par l'angle du coup
