@@ -8,6 +8,7 @@
 * Une souris
 * Une connexion à Internet
 
+***
 
 # Installer Unity
 Suivi le tuto ci-joint :
@@ -23,11 +24,15 @@ Suivi le tuto ci-joint :
 
 *https://unity3d.com/fr/get-unity/download
 
+***
+
 # Connecter le PSMove
 
 Télécharger le fichier [PSMove API](https://github.com/thp/psmoveapi/releases/download/4.0.8/psmoveapi-4.0.8-windows-msvc2017-x64.zip)*
 
 Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip)**
+
+***
 
 ## Appairer les manettes : 
 1. Décompresser le fichier _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
@@ -44,6 +49,8 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 12. Après un certain temps, la LED va rester active, cela signifie que la manette est bien appairée à l'ordinateur
 13. L'invité de commande et le câble ne sont plus d'aucune utilité
 
+***
+
 ## Tester les manettes 
 1. Décompresser le fichier _PSMoveService_0.9_alpha9.0.1.zip_
 2. Se rendre dans le répertoire bin de _PSMoveService_0.9_alpha9.0.1_
@@ -59,6 +66,8 @@ Si tout fonctionne bien, la partie suivante peut commencer
 *https://github.com/thp/psmoveapi/releases/download/4.0.8/psmoveapi-4.0.8-windows-msvc2017-x64.zip
 
 **https://github.com/psmoveservice/PSMoveService/releases/download/v0.9-alpha9.0.1/PSMoveService_0.9_alpha9.0.1.zip
+
+***
 
 # Orientation du sabre sur Unity
 
