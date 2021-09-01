@@ -31,17 +31,17 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 
 ## Appairer les manettes : 
 1. Décompresser le fichier _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
-2. Se rendre dans le répertoire **lib** et copier tout son contenu
-3. Coller tout les fichiers dans le répertoire **bin**
+2. Se rendre dans le répertoire **lib** de _psmoveapi-4.0.8-windows-msvc2017-x64.zip_ et copier tout son contenu
+3. Coller tout les fichiers dans le répertoire **bin** de _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
 4. Ouvrir l'invité de commande en _Administrateur_
 5. Dans l'invité de commande, se déplacer jusque dans le répertoire **bin** de _psmoveapi-4.0.8-windows-msvc2017-x64_ (cd psmoveapi-4.0.8-windows-msvc2017-x64/bin)
 6. Brancher le PSMove à l'ordinateur à l'aide d'un câble Mini-USB
 7. Dans l'invité de commande, taper psmove.exe
 8. Toujours dans l'invité de commande, taper psmove.exe pair
 9. Après quelques secondes, débrancher le psmove 
-10. Appuyer sur le bouton PlayStation de la manette afin de faire clignoter la led
+10. Appuyer sur le bouton PlayStation de la manette afin de faire clignoter la LED rouge du PSMove
 11. Dès que la LED s'éteint, cliquer à nouveau sur le bouton PlayStation
-12. Après un certain temps, la LED devrait rester active, cela signifie que la manette est bien appairée à l'ordinateur
+12. Après un certain temps, la LED va rester active, cela signifie que la manette est bien appairée à l'ordinateur
 13. L'invité de commande et le câble ne sont plus d'aucune utilité
 
 ## Tester les manettes 
@@ -50,7 +50,7 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 3. Executer **PSMoveServiceAdmin.exe**
 4. Executer **PSMoveConfigTool**
 5. Dans la fenêtre qui vient d'apparaitre, cliquer sur Connect
-6. Pour tester le fonctionnement de la manette, cliquer sur Controller Settings. Si la manette n'apparait pas, redémarrer l'ordinateur et réessayer
+6. Pour tester le fonctionnement de la manette, cliquer sur Controller Settings. Si la manette n'apparait pas, redémarrer l'ordinateur et réessayer. Si elle n'apparait toujours pas, rendez-vous dans les paramètres bluetooth, supprimez le périphérique _Motion Controller_ puis recommencer l'étape d'appairage des manettes.
 7. Cliquer sur Controller Tests
 8. Vous pourrez ensuite tester les différents capteurs de la manette
 
