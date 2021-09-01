@@ -7,6 +7,7 @@
 * Un clavier
 * Une souris
 * Une connexion à Internet
+* Un ordinateur avec bluetooth (utiliser une clé blutooth dans le cas contraire)
 
 ***
 
