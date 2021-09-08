@@ -77,7 +77,8 @@ creer un menu qui apparit lorsque quon execute le jeu, continet bouton jouer, qu
 
 creer differente expression facial et  les appliquer au joueur, les rndre dynamique ssuivant la situation
 
+# Implémenter les couleurs
 
-
+creer differents skin avec les couleurs, mettre dans la BD, automatiser sur tous les jeux 
 
 
