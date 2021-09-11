@@ -12,7 +12,25 @@
 
 ***
 
-Installation de l'environnement : 
+# Installation de l'environnement 
+## Installation d'Unity
+
+Installation d'UnityHub à partir du [site web d'Unity](https://unity3d.com/fr/get-unity/download)*
+
+Une fois UnityHub installé, se rendre dans Installs puis installer la version _Unity 2020.3.7f1 (LTS)_
+
+Si la version d'apparaît pas, il est possible de la télécharger depuis les [archives d'Unity](https://unity3d.com/get-unity/download/archive)** puis de l'ajouter manuellement
+
+
+*https://unity3d.com/fr/get-unity/download
+
+**https://unity3d.com/get-unity/download/archive
+
+## Récupération du projet
+
+Afin de récupérer le projet depuis GitHub, il suffit d'installer GitHub Desktop à [cette adresse](https://desktop.github.com/)**
+
+*https://desktop.github.com/
 
 # Implémentation des sabres du sabre sur Unity
 
