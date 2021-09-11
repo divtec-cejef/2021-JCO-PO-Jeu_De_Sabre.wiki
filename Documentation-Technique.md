@@ -17,7 +17,7 @@
 
 Installation d'UnityHub à partir du [site web d'Unity](https://unity3d.com/fr/get-unity/download)*
 
-Une fois UnityHub installé, se rendre dans Installs puis installer la version _Unity 2020.3.7f1 (LTS)_
+Une fois UnityHub installé, se rendre dans _Installs_ puis installer la version _Unity 2020.3.7f1 (LTS)_
 
 Si la version d'apparaît pas, il est possible de la télécharger depuis les [archives d'Unity](https://unity3d.com/get-unity/download/archive)** puis de l'ajouter manuellement
 
@@ -30,10 +30,13 @@ Si la version d'apparaît pas, il est possible de la télécharger depuis les [a
 
 Afin de récupérer le projet depuis GitHub, il suffit d'installer GitHub Desktop à [cette adresse](https://desktop.github.com/)**
 
-Ensuite il suffit de cloner le Repository sur l'ordinateur, par défaut, le projet va apparaitre dans C:\Users\Document\GitHub
+Ensuite il suffit de cloner le Repository sur l'ordinateur, par défaut, le projet va apparaitre dans _C:\Users\Document\GitHub_
 
 ## Lancement du projet
 
+Dans UnityHub, se rendre dans _Project_ puis cliquer sur Add
+
+Importer le projet Unity récupérer plus tôt sur GitHub
 
 
 *https://desktop.github.com/
