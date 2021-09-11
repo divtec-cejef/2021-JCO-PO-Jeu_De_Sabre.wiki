@@ -2,14 +2,17 @@
 * Une manette PSMove
 * Une chargeur PSMove
 * Un câble Mini-USB
-* Un ordinateur avec les permissions administrateurs
+* Un ordinateur 
+  * avec les permissions administrateurs
+  * avec bluetooth (utiliser une clé blutooth dans le cas contraire)
 * Un écran
 * Un clavier
 * Une souris
 * Une connexion à Internet
-* Un ordinateur avec bluetooth (utiliser une clé blutooth dans le cas contraire)
 
 ***
+
+Installation de l'environnement : 
 
 # Implémentation des sabres du sabre sur Unity
 
