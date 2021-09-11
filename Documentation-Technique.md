@@ -30,6 +30,12 @@ Si la version d'apparaît pas, il est possible de la télécharger depuis les [a
 
 Afin de récupérer le projet depuis GitHub, il suffit d'installer GitHub Desktop à [cette adresse](https://desktop.github.com/)**
 
+Ensuite il suffit de cloner le Repository sur l'ordinateur, par défaut, le projet va apparaitre dans C:\Users\Document\GitHub
+
+## Lancement du projet
+
+
+
 *https://desktop.github.com/
 
 # Implémentation des sabres du sabre sur Unity
