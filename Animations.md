@@ -23,6 +23,6 @@ Les sabres ont chaque un effet de trainé quand ils se déplacent. une trainé d
 ## Effet de Stun 
 L'effet de stun est un effet qui apparait quand un joueur est étourdit soit par une parade ou quand il perd le round.
 
-la particule de l'effet utilisé est `etoile.png` les particules tourne au tour de la tête du joueurs
+la particule de l'effet est `etoile.png` les particules tourne au tour de la tête du joueurs
 
 ![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
