@@ -19,7 +19,7 @@ _lien du site Mixamo : https://www.mixamo.com/_
 # Implémentation d'effets
 Création d'un effet à partir de `ParticleSystem` 
 
-# effets sur les sabres
+# Effets sur les sabres
 
 ## Effet de Parade
 
