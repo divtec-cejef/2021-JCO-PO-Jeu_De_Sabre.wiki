@@ -69,7 +69,7 @@ Délimiter une zone de combat et empêcher les joueurs d'y sortir grâce à un s
 
 # Collision
 
-Appliquer des collider au sabres et aux personnages
+Appliquer des composant "collider" au sabres et aux personnages
 Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
 
 
