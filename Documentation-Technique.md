@@ -49,7 +49,7 @@ Importer le projet Unity récupérer plus tôt sur GitHub
 
 # Implémentation de la PS Eye
 Installer les drivers de la caméra
-Récupérer les valeurs de position des boules lumineuss de la caméra
+Récupérer les valeurs de position des boules lumineuses grace à ce script
 Transférer ces valeurs vers Unity
 
 # Implementer les personnage 
