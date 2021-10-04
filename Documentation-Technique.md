@@ -50,25 +50,27 @@ Importer le projet Unity récupérer plus tôt sur GitHub
 # Implémentation de la PS Eye
 Installer les drivers de la caméra
 Récupérer les valeurs de position des boules lumineuses grace à ce script
-Transférer ces valeurs vers Unity grace a ce script en python 
-Recuperer les valeurs sur unity avec ce un json et ce script
+Transférer ces valeurs vers Unity grâce a ce script en python 
 
-# Implementer les personnage 
 
 # Implémentation des sabres sur Unity
-Prendre les sabres de l'asset POLYGON Samurai
-Leurs appliquer les valeurs du gyroscope des sabres ainsi que la position des boules lumineuses récupéré par la camera.
+Prendre les sabres ODACHI machin chouette la de l'asset POLYGON Samurai
+Leur appliquer les valeurs du gyroscope des sabres avec ce script :
+Il faut également récupérer la position des boules lumineuses dans un json grace a ce script
 
-# Liaison des jeux
-Créer une base de données qui permet de recuperer le nom, l'ID, la couleur ainsi que les points dans chaque jeux du joueur.
-Pour pouvoir inscrire un jouer, il faut créer un menu d'inscription qui permet à un ou a deux joueur de rentrer dans la base de données
-Utiliser des petites étiquettes en papier cartonné qui permet au joueur de se rappeler son ID qu'il devra utiliser pour pouvoir jouer aux jeux en sauvegardant sa progression.
+# Liaison a la base de données
+Récupérer dans la base de données le nom et la couleur du joueur a partir de l'ID. 
+A la fin de la partie envoyer les résultats des joueur dans la base de données.
 
-# Creation de l'environnement 
-Créer une map a partir des éléments donnés avec l'asset Polygon Samurai
-Délimiter une zone de combat et empêcher les joueurs de sortir de celle ci 
+# Création de l'environnement 
+Créer une map à partir des éléments de l'asset Polygon Samurai
 
+Délimiter une zone de combat et empêcher les joueurs d'y sortir grâce à un script qui téléporte les joueurs au centre de l'arène lorsque l'un des deux sort de la zone.
 
+# Collision
+
+Appliquer des collider au sabres et aux personnages
+Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
 
 
 
