@@ -81,7 +81,7 @@ Après avoir connecté la manette et vérifié que tout fonctionne correctement,
 1. Lancer Unity Hub
 2. Créer un nouveau projet 3D en utilisant la version d'Unity précédemment installé
 
-## Création de la scene 
+## Informations de bases
 
 Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre permettant d'agir sur le _jeu_. Dans ce tutoriel, nous n'allons pas en utiliser beaucoup mais retenez l'emplacement et l'utilité des onglets suivant : 
 
@@ -92,7 +92,7 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 * _Inspector_ : Il se trouve sur la **droite** de l'éditeur. Par défaut il est vide, mais dès lors qu'un objet est sélectionné, il affiche tout un tas d'information le concernant.
 * _Project_ : Il se trouve en **bas** de l'éditeur. Il est utilisé pour gérer les fichiers liés au projet et son arborescence
 
-Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuvent être posés.
+## Orientation d'un objet
 
 1. Dans Hierarchy, sélectionez Main Camera, et dans l'inspecteur, modifier sa position et sa rotation à 0.
 2. De nouveau dans la Hierarchy , appuyez sur clique droit  puis nouveau 3D Object et sélectionnez le cube.
@@ -131,5 +131,15 @@ Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvemen
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
 **https://pastebin.com/EGMt6hGW
 
+## Détection d'une collision
 
+Maintenant que notre cube tourne comme on le souhaite, vous pouvez le sélectionner et modifier ces proportions comme suit : 
+
+![Nouvelle proportion](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TransformSabre.png?token=AQXDT5EM7TGZ3FHCXXRSVU3BMRJMQ)
+
+On peut aussi lui ajouter un component Rigidbody et désactiver la case "Use Gravity", après ça l'Inspector de notre cube devrait ressembler à ça : 
+
+![Inspector Cube](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/InspectorCube.png?token=AQXDT5HQ4O7IBHCDYOR4XATBMRKE2)
+
+Une fois que tout est bon, on peut ajouter un nouveau cube à notre scene
 
