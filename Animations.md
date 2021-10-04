@@ -25,6 +25,7 @@ Création d'un effet à partir de `ParticleSystem`
 
 L'effet s'applique, quand les joueurs sont en parade.
 Il est composé des deux effets de l'Asset **PolygonParticleFX** soit `FX_GlowSpot_01` et `FX_Hexagon_01`.
+Les effets sont créée et détruit par le script `Parade.cs`.
 
 ### FX_Hexagon_01
 ![image de l'effet FX_Hexagon_01](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/FX_Hexagon_01.jpg?token=AQXDUAYAAWN7BH4FOTI2GITBMRBJC)
