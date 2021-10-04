@@ -96,18 +96,34 @@ Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuve
 
 1. Dans Hierarchy, sélectionez Main Camera, et dans l'inspecteur, modifier sa position et sa rotation à 0.
 2. De nouveau dans la Hierarchy , appuyez sur clique droit  puis nouveau 3D Object et sélectionnez le cube.
-3. Placé le devant la camera de manière à qu'il soit pleinement visible par celle-ci.
 4. Retournez dans la Hierarchy et sélectionnez le cube, modifier sa position à 0, 0, 5 et sa rotation à 0.
-5. Un onglet Inspector. Appuyez sur **Add Component**.
-6. Sélectionnez ensuite le Component **New Script**.
-7. Nommez le "PSMove".
-8. Dans Project, créer un dossier "Plugin"
-9. Téléchargez ensuite le fichier c# suivant : [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip)*
-10. Décompresser le fichier
-11. Dans le dossier "Plugin", placer les deux fichier DLL téléchargé plus tôt
-12. Dans Assets, placer le fichier "PSMoveAPI.cs"
+
+![Transform](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Transform.png?token=AQXDT5GAL3D5NBDRR5TZWFDBMRAYC)
+
+5. Dans l'onglet Inspector, cocher "IsTrigger" dans le composant "Box Collider"
+
+![Box Collider](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Box%20Collider.png?token=AQXDT5ALJBY3CTNM5KLMV3TBMRAOC)
+
+6. Dans l'onglet Game, vous devriez obtenir quelque chose comme ca :
+
+![camera vision](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/camera.png?token=AQXDT5EN3PV6TVGCWSBCW63BMRBLA)
+
+6. Dans l'onglet Inspector Appuyez sur **Add Component**.
+7. Sélectionnez ensuite le Component **New Script**.
+8. Nommez le "PSMove".
+9. Dans Project, créer un dossier "Plugin".
+10. Téléchargez ensuite le fichier c# suivant : [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip)*
+11. Décompresser le fichier
+12. Dans le dossier "Plugin", placer les deux fichier DLL téléchargé plus tôt
+13. Dans Assets, placer le fichier "PSMoveAPI.cs"
+14. Ouvrir le fichier "PSMove" créé plus tôt et supprimer les deux fonctions de base
+15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW) à l'intérieur de la classe, vous devriez obtenir quelque chose comme ça :
 
 
+![Awake Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Awake.png?token=AQXDT5EJWSIS5G2XK3UIAJDBMRIMQ)
+
+
+![Update Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Update.png?token=AQXDT5CMC3MZMRTK6MCKPTLBMRIMI)
 
 
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
