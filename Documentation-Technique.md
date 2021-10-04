@@ -93,7 +93,7 @@ Chaque animation est déclenché via un booléen du meme nom que l'animation qu'
 Exemple : `isSlideWalkRight`.
 
 ## Déplacement
-Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay on a donc utiliser des animations de déplacements de [Mixamo](https://www.mixamo.com/). On utilise en tout quatre pour avant ,arrière,gauche et droite. Elles sont activé et désactivé via des booléens par le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active l'animation des deux joueurs selon le type d'attaque en cours.
+Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay on a donc utilisé des animations de déplacements de [Mixamo](https://www.mixamo.com/). On utilise en tout quatre pour avant ,arrière,gauche et droite. Elles sont activé et désactivé par les booléens énoncé plutôt, via le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active l'animation des deux joueurs selon le type d'attaque en cours.
 
 _lien du site Mixamo : https://www.mixamo.com/_
 
