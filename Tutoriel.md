@@ -10,7 +10,6 @@
 * Un clavier
 * Une souris
 * Une connexion à Internet
-* Unity NOM DE VERSION
 
 ***
 
@@ -85,6 +84,9 @@ Après avoir connecté la manette et vérifié que tout fonctionne correctement,
 ## Création de la scene 
 
 Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre permettant d'agir sur le _jeu_. Dans ce tutoriel, nous n'allons pas en utiliser beaucoup mais retenez l'emplacement et l'utilité des onglets suivant : 
+
+![Unity Menu](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/UnityBasicMenu.png?token=AQXDT5ADRDVZZCWISSYXFJTBMQ4FM)
+
 * _Scene_ : Sûrement le premier onglet que vous avez remarqué, il se trouve au **centre** de l'éditeur, ce dernier permet d'agir en 3D sur tout les objets contenu dans le jeu.
 * _Hierarchy_ : Il se trouve sur la **gauche** de l'éditeur, il permet notamment de gérer tout ce qui se trouve dans la Scene
 * _Inspector_ : Il se trouve sur la **droite** de l'éditeur. Par défaut il est vide, mais dès lors qu'un objet est sélectionné, il affiche tout un tas d'information le concernant.
@@ -95,10 +97,23 @@ Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuve
 1. Dans Hierarchy, sélectionez Main Camera, et dans l'inspecteur, modifier sa position et sa rotation à 0.
 2. De nouveau dans la Hierarchy , appuyez sur clique droit  puis nouveau 3D Object et sélectionnez le cube.
 3. Placé le devant la camera de manière à qu'il soit pleinement visible par celle-ci.
-4. Retournez dans la Hierarchy et sélectionnez le cube.
+4. Retournez dans la Hierarchy et sélectionnez le cube, modifier sa position à 0, 0, 5 et sa rotation à 0.
 5. Un onglet Inspector. Appuyez sur **Add Component**.
 6. Sélectionnez ensuite le Component **New Script**.
-7. Nommez le PSMove.
-8. Téléchargez ensuite le code du fichier suivant : 
+7. Nommez le "PSMove".
+8. Dans Project, créer un dossier "Plugin"
+9. Téléchargez ensuite le fichier c# suivant : [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip)*
+10. Décompresser le fichier
+11. Dans le dossier "Plugin", placer les deux fichier DLL téléchargé plus tôt
+12. Dans Assets, placer le fichier "PSMoveAPI.cs"
 
-9. 
+
+
+
+*https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
+
+Vous pouvez dors et déjà retourner dans l'editeur et lancer le jeu
+Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvement
+
+
+
