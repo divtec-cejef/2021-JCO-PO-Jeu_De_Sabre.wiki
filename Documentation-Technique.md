@@ -55,7 +55,11 @@ Transférer ces valeurs vers Unity grâce a ce script en python
 
 # Implémentation des sabres sur Unity
 Prendre les sabres ODACHI machin chouette la de l'asset POLYGON Samurai
+
+## Orientation
 Leur appliquer les valeurs du gyroscope des sabres avec ce script :
+
+## Position
 Il faut également récupérer la position des boules lumineuses dans un json grace a ce script
 
 # Liaison a la base de données
