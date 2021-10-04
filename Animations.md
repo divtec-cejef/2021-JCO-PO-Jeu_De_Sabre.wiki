@@ -1,8 +1,20 @@
 # Animations des personnages
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Animator.png?token=AQXDUA2OWEKYZCSOQZ4XGIDBMRCF4)
+
+* NormalWalk : déplacement avant
+* MoveBack : déplacement arrière
+* SlideWalkRight : déplacement latérale droit
+* SlideWalkLeft : déplacement latérale gauche
+* Death : animation de mort du joueur
+* HeadHit : animation de douleur 
+* Idle : animation de base du joueur quand rien ne se passe (légère respiration)
+
+Chaque animation est déclenché via un booléen du meme nom que l'animation qu'il active avec "is" devant exemple : `isSlideWalkRight`.
 
 ## Déplacement
-Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay on a donc utiliser des animations de déplacements de Mixamo. On utilise en tout quatre pour avant ,arrière,gauche et droite. Elles sont activé et désactivé via des booléens par le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active l'animation des deux joueurs selon le type d'attaque en cours.
+Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay on a donc utiliser des animations de déplacements de [Mixamo](https://www.mixamo.com/). On utilise en tout quatre pour avant ,arrière,gauche et droite. Elles sont activé et désactivé via des booléens par le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active l'animation des deux joueurs selon le type d'attaque en cours.
 
+_lien du site Mixamo : https://www.mixamo.com/_
 
 # Implémentation d'effets
 Création d'un effet à partir de `ParticleSystem` 
