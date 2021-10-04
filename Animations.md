@@ -30,6 +30,6 @@ la particule de l'effet est `etoile.png` les particules tourne au tour de la tê
 ## Effet de Exhausted
 
 L'effet de stun apparait quand le joueur n'a plus d'énergie.
-la particule de l'effet est `goutte.png` les particules tombe devant le visage du joueurs
+la particule de l'effet est `goutte.png` les particules tombent devant le visage du joueurs
 
 ![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
