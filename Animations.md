@@ -11,4 +11,6 @@ Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gamepl
 
 ### Effet de trainé
 Les sabres ont chaque un effet de trainé quand ils se déplace. une trainé de couleur bleu pour le joueur 1 et rouge pour le joueur 2. 
+
+![Exemple de trainé de sabre](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TraineDeSabre.jpg?token=AQXDUA4HV6HHU46IIU4CPL3BMQY4U)
 ## 
