@@ -16,7 +16,7 @@ Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gamepl
 
 _lien du site Mixamo : https://www.mixamo.com/_
 
-# Implémentation d'effets
+# Implémentation d'effet
 Création d'un effet à partir de `ParticleSystem` 
 
 # Effets sur les sabres
