@@ -117,19 +117,19 @@ Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuve
 12. Dans le dossier "Plugin", placer les deux fichier DLL téléchargé plus tôt
 13. Dans Assets, placer le fichier "PSMoveAPI.cs"
 14. Ouvrir le fichier "PSMove" créé plus tôt et supprimer les deux fonctions de base
-15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW) à l'intérieur de la classe, vous devriez obtenir quelque chose comme ça :
-
+15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW)** à l'intérieur de la classe, vous devriez obtenir quelque chose comme ça :
 
 ![Awake Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Awake.png?token=AQXDT5EJWSIS5G2XK3UIAJDBMRIMQ)
-
 
 ![Update Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Update.png?token=AQXDT5CMC3MZMRTK6MCKPTLBMRIMI)
 
 
-*https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
-
 Vous pouvez dors et déjà retourner dans l'editeur et lancer le jeu
-Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvement
+
+Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvement et vous pouvez le réinitialiser en appuyant sur la touche R
+
+*https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
+**https://pastebin.com/EGMt6hGW
 
 
 
