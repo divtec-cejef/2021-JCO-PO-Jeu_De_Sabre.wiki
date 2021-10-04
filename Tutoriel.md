@@ -98,6 +98,6 @@ Maintenant que tout est clair, les élements de la scene qu'on va utiliser peuve
 5. Un onglet Inspector. Appuyez sur **Add Component**.
 6. Sélectionnez ensuite le Component **New Script**.
 7. Nommez le PSMove.
-8. Copiez ensuite le code du fichier suivant : 
+8. Téléchargez ensuite le code du fichier suivant : 
 
 9. 
