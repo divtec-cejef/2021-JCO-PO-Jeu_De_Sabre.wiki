@@ -26,3 +26,10 @@ L'effet de stun est un effet qui apparait quand un joueur est étourdit soit par
 la particule de l'effet est `etoile.png` les particules tourne au tour de la tête du joueurs
 
 ![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
+
+## Effet de Exhausted
+
+L'effet de stun apparait quand le joueur n'a plus d'énergie.
+la particule de l'effet est `goutte.png` les particules tombe devant le visage du joueurs
+
+![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
