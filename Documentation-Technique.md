@@ -103,14 +103,14 @@ Lorsqu'un joueur sort de l'arène de combat, il rentre en contact avec un 'trigg
 * SlideWalkRight : déplacement latérale droit
 * SlideWalkLeft : déplacement latérale gauche
 * Death : animation de mort du joueur
-* HeadHit : animation de douleur 
+* HeadHit : animation de douleur.
 * Idle : animation de base du joueur quand rien ne se passe (légère respiration)
 
-Chaque animation est déclenché via un booléen du meme nom que l'animation qu'il active avec "is" devant. 
+Chaque animation est déclenché via un booléen.
 Exemple : `isSlideWalkRight`.
 
 ## Déplacement
-Durant une partie les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay on a donc utilisé des animations de déplacements de [Mixamo](https://www.mixamo.com/). On utilise en tout quatre pour avant ,arrière,gauche et droite. Elles sont activé et désactivé par les booléens énoncé plutôt, via le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active l'animation des deux joueurs selon le type d'attaque en cours.
+Durant une partie, les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay nous avons utilisé des animations de déplacements de [Mixamo](https://www.mixamo.com/). Nous utilisons quatre animations pour les déplacements :  avant, arrière, gauche et droite. Elles sont activés et désactivés par les booléens énoncés plutôt, via le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active les animations des deux joueurs selon le type d'attaque en cours.
 
 _lien du site Mixamo : https://www.mixamo.com/_
 
@@ -121,29 +121,28 @@ Création d'un effet à partir de `ParticleSystem`
 
 ## Effet de Parade
 
-L'effet s'applique, quand les joueurs sont en parade.
-Il est composé des deux effets de l'Asset **PolygonParticleFX** soit `FX_GlowSpot_01` et `FX_Hexagon_01`.
-Les effets sont créée et détruit par le script `Parade.cs` les effet sont bleu pour le joueur 1 et rouge pour le joueur 2.
+L'effet s'applique quand les joueurs sont en parade.
+Il est composé de `FX_GlowSpot_01` et `FX_Hexagon_01` de l'Asset **PolygonParticleFX** `.
+Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1, ils s'afficheront en bleu, et
 
 ## Effet de trainé
-Les sabres ont chaque un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et rouge pour le joueur 2. 
+Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et une rouge pour le joueur 2. 
 
 ![Exemple de trainé de sabre](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TraineDeSabre.jpg?token=AQXDUA4HV6HHU46IIU4CPL3BMQY4U)
 
 
 # Effets sur les joueurs
 
-## Effet de stun
-L'effet de stun est un effet qui apparait quand un joueur est étourdit soit par une parade ou quand il perd le round.
-
-la particule de l'effet est `etoile.png` les particules tourne au tour de la tête du joueurs
+## Effet d'étourdissement 
+L'effet d'étourdissement est un effet qui apparait quand un joueur est étourdit par la collision de son sabre à une parade. Il apparait également sur le joueur défait a la fin des rounds.
+la particule de l'effet est `etoile.png`. les particules tournent au tour de la tête du joueur.
 
 ![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
 
-## Effet de exhausted 
+## Effet de fatigue
 
-L'effet de exhausted apparait quand le joueur n'a plus d'énergie.
-la particule de l'effet est `goute.png` les particules tombent devant le visage du joueurs
+L'effet de fatigue apparait quand le joueur n'a plus d'énergie.
+la particule de l'effet est `goute.png`. Les particules tombent devant le visage du joueur
 
 ![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
 
