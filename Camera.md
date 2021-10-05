@@ -21,8 +21,13 @@ Si votre caméra est branchée, vous devriez voire apparaître deux lignes resse
 
 Cliquer sur une des deux puis remplacez son driver actuel par "libusb-win32", si le driver n'apparait pas, essayez de redémarrer l'ordinateur et de rebrancher la caméra
 
+![Replace Drivers](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/ZadigReplace.png?token=AQXDT5DNNFWYKCN2WT3ZQGLBMUZ2M)
+
 Une fois cela fait, effectuer la même manipulation avec le deuxième périphérique
 
+## Test de fonctionnement
+
+Afin de tester si la caméra à été correctement installé, il est nécessaire d'utiliser un logiciel nommé "PSMoveService". Le tutoriel d'installation de se logiciel est disponible au début de cette page, dans la section "Connecter le PSMove", télécharger le fichier PSMove Service puis suivez les étapes  de "Tester les manettes" jusqu'à 5: 
 
 
 
