@@ -73,8 +73,9 @@ Vous pouvez retrouver le sabres (SM_Wep_Odachi_01) utilisé dans le jeu dans l'a
 
 
 # 5. Liaison a la base de données
-Récupérer dans la base de données le nom et la couleur du joueur a partir de l'ID. 
-A la fin de la partie envoyer les résultats des joueur dans la base de données.
+Le code de ce fichier permet de récupérer dans la base de données le nom et la couleur du joueur à partir de l'ID. 
+
+A la fin de la partie, les résultats sont envoyés dans la base de donnés grâce a ce script : 
 
 # 6. Collision
 
