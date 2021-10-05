@@ -27,9 +27,42 @@ Une fois cela fait, effectuer la même manipulation avec le deuxième périphér
 
 ## Test de fonctionnement
 
-Afin de tester si la caméra à été correctement installé, il est nécessaire d'utiliser un logiciel nommé "PSMoveService". Le tutoriel d'installation de se logiciel est disponible au début de cette page, dans la section "Connecter le PSMove", télécharger le fichier PSMove Service puis suivez les étapes  de "Tester les manettes" jusqu'à 5: 
+Afin de tester si la caméra à été correctement installé, il est nécessaire d'utiliser un logiciel nommé "PSMoveService". Le tutoriel d'installation de se logiciel est disponible au début de [cette page](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel), dans la section "Connecter le PSMove", télécharger le fichier PSMove Service puis suivez le chapitre de "Tester les manettes" jusqu'à l'étape 5: 
 
+Une fois sur une fenêtre semblable à ceci, cliquer sur "Tracker Settings"
 
+![ConfigToolMenu](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/PSMoveMenu.png?token=AQXDT5HSPFVJMNMU73KM6RTBMU3EK)
 
+Puis sur "Test Video Feed"
+
+![TrackerSettings](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/PSMoveTrackerMenu.png?token=AQXDT5HX3N4OWNP2RSCVTQDBMU3GI)
+
+Si tout c'est bien passé, vous devriez voir la vision de la caméra en temps réel
+
+# Récupération de la position de la manette
+
+Maintenant que la caméra est correctement configuré, nous pouvons commencer le tracking des manettes
+
+Avant toute choses, il vous faudra télécharger les fichiers suivants : 
+
+[FreePIE](https://freepie.software.informer.com/download/?caef5f3)
+
+[PSMoveFreepieBridge](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveFreepieBridge.zip)
+
+1. Exécuter freepie.1.8.659.0.msi
+2. Une fois FreePie installé laissez l'éditeur vide en arrière plan
+3. Décompressez "PSMoveFreepieBridge.zip"
+4. Exécutez PSMoveFreepieBridge.exe
+5. Répondez au question dans 
+
+- 2 	(Which device type do you want to track)
+	
+- 1 	(How many controllers do you want to track (1-4)? Note that more than 1 disables raw sensor data access and 4 disables button access)
+	
+- 0 	(Enter the ID of the device you wish to use)
+	
+- n 	(Do you want to use a custom bulb color for this controller (y/n))
+	
+- -1 	(For virtual controllers, which axis corresponds to the trigger (-1 for default))
 
 *https://github.com/pbatard/libwdi/releases/download/b755/zadig-2.6.exe
