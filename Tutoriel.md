@@ -148,11 +148,11 @@ Une fois que tout est bon, on peut ajouter un nouveau cube à notre scène
 
 2. Ajoutez les différents Component à ce cube et modifiez sa position afin que son Inspector ressemble à ça
 
-![Collision Cube Inspector](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/CubeCollisionInspector.png?token=AQXDT5G72PO5DNXJAGN3S4TBMUUH4)
+![Collision Cube Inspector](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/CubeCollisionInspector.png)
 
 Dans l'onglet Game, votre scène devrait ressembler à ça : 
 
-![Nouvelle Scene](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/NouvelleScene.png?token=AQXDT5FHTNJC6F77U3OM2JTBMUUOU)
+![Nouvelle Scene](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/NouvelleScene.png)
 
 Si vous lancez le jeu, le rectangle suivra toujours l'orientation de votre manette et passera à travers le nouveau cube.
 
