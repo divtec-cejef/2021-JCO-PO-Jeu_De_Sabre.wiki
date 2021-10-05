@@ -58,7 +58,7 @@ Prendre les sabres SM_Wep_Odachi_01 de l'asset POLYGON Samurai
 
 ## Orientation
 Leur appliquer les valeurs du gyroscope des sabres avec ce script :
-![Code orientation des sabres](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Code%20orientation%20et%20rotation.jpg?token=AQXDTTRUH5QGGUJUQNBO5J3BMQ2S6)
+![Code orientation des sabres](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Code%20orientation%20et%20rotation.jpg?token=AQXDTTRUH5QGGUJUQNBO5J3BMQ2S6)
 
 ## Position
 Il faut également récupérer la position des boules lumineuses dans un json grace a ce script
@@ -85,7 +85,7 @@ _Exemple : Si il opère une attaque par le flanc droit, les deux joueurs se dép
 
 Pour faire ceci nous créons via le script `CollisionPlayer.cs` deux hitbox sur les côtés des joueurs.
 
-![Visualisation des Hitbox créées par le script](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TypeColision.jpg?token=AQXDUA2OKRYLH3WMOVICV4TBMRH6S)
+![Visualisation des Hitbox créées par le script](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TypeColision.jpg?token=AQXDUA2OKRYLH3WMOVICV4TBMRH6S)
 
 Lorsque le sabre entre dans le collider du joueur, le script va vérifier si l'un des côtés est touchés, il déplacera les joueurs en fonction du coup. Si aucun des deux côtés n'a été touché alors l'adversaire reculera et nous avancerons.
 
@@ -96,7 +96,7 @@ _les valeurs de déplacement sont aléatoires (l'angle de rotation, la vitesse d
 Lorsqu'un joueur sort de l'arène de combat, il rentre en contact avec un 'trigger' entourant la zone. Alors, le script `CollisionArene.cs` permettant de les téléporter au centre est exécuté.
 
 # Animations des personnages
-![](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Animator.png?token=AQXDUA2OWEKYZCSOQZ4XGIDBMRCF4)
+![](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Animator.png?token=AQXDUA2OWEKYZCSOQZ4XGIDBMRCF4)
 
 * NormalWalk : déplacement avant
 * MoveBack : déplacement arrière
@@ -128,7 +128,7 @@ Les effets sont créée et détruit par le script `Parade.cs` les effet sont ble
 ## Effet de trainé
 Les sabres ont chaque un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et rouge pour le joueur 2. 
 
-![Exemple de trainé de sabre](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TraineDeSabre.jpg?token=AQXDUA4HV6HHU46IIU4CPL3BMQY4U)
+![Exemple de trainé de sabre](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TraineDeSabre.jpg?token=AQXDUA4HV6HHU46IIU4CPL3BMQY4U)
 
 
 # Effets sur les joueurs
@@ -138,14 +138,14 @@ L'effet de stun est un effet qui apparait quand un joueur est étourdit soit par
 
 la particule de l'effet est `etoile.png` les particules tourne au tour de la tête du joueurs
 
-![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
+![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
 
 ## Effet de exhausted 
 
 L'effet de exhausted apparait quand le joueur n'a plus d'énergie.
 la particule de l'effet est `goute.png` les particules tombent devant le visage du joueurs
 
-![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
+![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
 
 
 
