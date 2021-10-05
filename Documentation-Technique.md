@@ -58,7 +58,7 @@ Pour connecter les manettes à votre poste, suivez la procédure du chapitre [Co
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#connecter-le-psmove
 
 ## Orientation d'un PS Move dans Unity
-Pour pouvoir utiliser les valeurs renvoyé par le gyroscope du ps move sur Unity vous devez utiliser le code du script [PSMove.cs](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/PSMove.cs)* Celui-ci récupère les valeurs du PS Move via des fonctions de l'API [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip)**.
+Pour pouvoir utiliser les valeurs renvoyées par le gyroscope du PSMove sur Unity vous devez utiliser le code du script [PSMove.cs](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/PSMove.cs)* Celui-ci récupère les valeurs du PS Move via des fonctions de l'API [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip)**.
 
 _Vous retrouverez plus d'information dans le **Tutoriel** au chapitre [Orientation d'un objet](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#orientation-dun-objet)_***.
 
@@ -76,7 +76,7 @@ Leur appliquer les valeurs du gyroscope des sabres avec ce script :
 ![Code orientation des sabres](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Code%20orientation%20et%20rotation.jpg?token=AQXDTTRUH5QGGUJUQNBO5J3BMQ2S6)
 
 ## Position
-Il faut également récupérer la position des boules lumineuses dans un json grace a ce script
+Il faut également récupérer la position des boules lumineuses dans un json grâce a ce script
 
 # Liaison a la base de données
 Récupérer dans la base de données le nom et la couleur du joueur a partir de l'ID. 
