@@ -127,29 +127,29 @@ _lien du site Mixamo : https://www.mixamo.com/_
 # 9. Implémentation d'effet
 Création d'un effet à partir de `ParticleSystem` 
 
-# 10. Effets sur les sabres
+## 9. Effets sur les sabres
 
-## 10.1 Effet de Parade
+### 9.1.1 Effet de Parade
 
 L'effet s'applique quand les joueurs sont en parade.
 Il est composé de `FX_GlowSpot_01` et `FX_Hexagon_01` de l'Asset **PolygonParticleFX**.
 Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1, ils sont en bleu, et en rouge pour le joueur 2.
 
-## 10.2 Effet de trainé
+### 9.1.2 Effet de trainé
 Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et une rouge pour le joueur 2. 
 
 ![Exemple de trainé de sabre](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/TraineDeSabre.jpg)
 
 
-# 11. Effets sur les joueurs
+## 9.2. Effets sur les joueurs
 
-## 11.1 Effet d'étourdissement 
+### 9.2.1 Effet d'étourdissement 
 L'effet d'étourdissement est un effet qui apparait quand un joueur est étourdit par la collision de son sabre à une parade. Il apparait également sur le joueur défait a la fin des rounds.
 la particule de l'effet est `etoile.png`. les particules tournent au tour de la tête du joueur.
 
 ![Effet de stun](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Stun.jpg)
 
-## 11.2 Effet de fatigue
+### 9.2.2 Effet de fatigue
 
 L'effet de fatigue apparait quand le joueur n'a plus d'énergie.
 la particule de l'effet est `goute.png`. Les particules tombent devant le visage du joueur
