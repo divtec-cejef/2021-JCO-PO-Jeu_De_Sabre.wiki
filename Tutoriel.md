@@ -164,6 +164,8 @@ Maintenant que nos deux objets on la possibilité de se toucher, il est possible
 
 Si vous retournez sur Unity, lorsque les deux objets vont entrer en collision, le cube devrait changer de couleur et revenir à la normal lors de la sortie
 
+![Changement de couleur](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/SceneChangementCollision.png?token=AQXDT5DMEWP7U7LHD5VVYS3BMUXQG)
+
 
 
 
