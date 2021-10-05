@@ -161,16 +161,11 @@ Si tout est bon, au lancement du jeu, l'objet devrait récupérer la position de
 
 ****https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Tracker_1.cs
 
-# 5. Liaison a la base de données
-Le code de ce fichier permet de récupérer dans la base de données le nom et la couleur du joueur à partir de l'ID. 
-
-A la fin de la partie, les résultats sont envoyés dans la base de donnés grâce a ce script : 
-
-# 6. Collision
+# 5. Collision
 
 Appliquer des composants "capsule collider" aux sabres et aux personnages.
 
-## 6.1 Collision entre un sabre et un joueur
+## 5.1 Collision entre un sabre et un joueur
 
 Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
 
@@ -186,11 +181,11 @@ Lorsque le sabre entre dans le collider du joueur, le script va vérifier si l'u
 
 _les valeurs de déplacement sont aléatoires (l'angle de rotation, la vitesse de déplacement, etc...)_
 
-## 6.2 Collision Arène
+## 5.2 Collision Arène
 
 Lorsqu'un joueur sort de l'arène de combat, il rentre en contact avec un 'trigger' entourant la zone. Alors, le script `CollisionArene.cs` permettant de les téléporter au centre est exécuté.
 
-# 7. Animations des personnages
+# 6. Animations des personnages
 ![](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Animator.png)
 
 * NormalWalk : déplacement avant
@@ -204,37 +199,37 @@ Lorsqu'un joueur sort de l'arène de combat, il rentre en contact avec un 'trigg
 Chaque animation est déclenché via un booléen.
 Exemple : `isSlideWalkRight`.
 
-## 7.1 Déplacement
+## 6.1 Déplacement
 Durant une partie, les joueurs se déplace sur l'arène. Pour dynamiser le gameplay nous avons utilisé des animations de déplacements de [Mixamo](https://www.mixamo.com/). Nous utilisons quatre animations pour les déplacements :  avant, arrière, gauche et droite. Elles sont activés et désactivés par les booléens énoncés plutôt, via le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active les animations des deux joueurs selon le type d'attaque en cours.
 
 _lien du site Mixamo : https://www.mixamo.com/_
 
-# 8. Implémentation d'effet
+# 7. Implémentation d'effet
 Création d'un effet à partir de `ParticleSystem` 
 
-## 8.1 Effets sur les sabres
+## 7.1 Effets sur les sabres
 
-### 8.1.1 Effet de Parade
+### 7.1.1 Effet de Parade
 
 L'effet s'applique quand les joueurs sont en parade.
 Il est composé de `FX_GlowSpot_01` et `FX_Hexagon_01` de l'Asset **PolygonParticleFX**.
 Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1, ils sont en bleu, et en rouge pour le joueur 2.
 
-### 8.1.2 Effet de trainé
+### 7.1.2 Effet de trainé
 Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et une rouge pour le joueur 2. 
 
 ![Exemple de trainé de sabre](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/TraineDeSabre.jpg)
 
 
-## 8.2. Effets sur les joueurs
+## 7.2. Effets sur les joueurs
 
-### 8.2.1 Effet d'étourdissement 
+### 7.2.1 Effet d'étourdissement 
 L'effet d'étourdissement est un effet qui apparait quand un joueur est étourdit par la collision de son sabre à une parade. Il apparait également sur le joueur défait a la fin des rounds.
 la particule de l'effet est `etoile.png`. les particules tournent au tour de la tête du joueur.
 
 ![Effet de stun](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Stun.jpg)
 
-### 8.2.2 Effet de fatigue
+### 7.2.2 Effet de fatigue
 
 L'effet de fatigue apparait quand le joueur n'a plus d'énergie.
 la particule de l'effet est `goute.png`. Les particules tombent devant le visage du joueur
