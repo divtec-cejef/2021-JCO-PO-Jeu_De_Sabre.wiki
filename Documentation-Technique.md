@@ -106,7 +106,7 @@ _les valeurs de déplacement sont aléatoires (l'angle de rotation, la vitesse d
 Lorsqu'un joueur sort de l'arène de combat, il rentre en contact avec un 'trigger' entourant la zone. Alors, le script `CollisionArene.cs` permettant de les téléporter au centre est exécuté.
 
 # Animations des personnages
-![](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Animator.png?token=AQXDUA2OWEKYZCSOQZ4XGIDBMRCF4)
+![](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Animator.png)
 
 * NormalWalk : déplacement avant
 * MoveBack : déplacement arrière
@@ -138,7 +138,7 @@ Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1
 ## Effet de trainé
 Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et une rouge pour le joueur 2. 
 
-![Exemple de trainé de sabre](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TraineDeSabre.jpg?token=AQXDUA4HV6HHU46IIU4CPL3BMQY4U)
+![Exemple de trainé de sabre](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/TraineDeSabre.jpg)
 
 
 # Effets sur les joueurs
@@ -147,14 +147,14 @@ Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé d
 L'effet d'étourdissement est un effet qui apparait quand un joueur est étourdit par la collision de son sabre à une parade. Il apparait également sur le joueur défait a la fin des rounds.
 la particule de l'effet est `etoile.png`. les particules tournent au tour de la tête du joueur.
 
-![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
+![Effet de stun](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Stun.jpg)
 
 ## Effet de fatigue
 
 L'effet de fatigue apparait quand le joueur n'a plus d'énergie.
 la particule de l'effet est `goute.png`. Les particules tombent devant le visage du joueur
 
-![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
+![Effet d'exhausted](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Exhausted.jpg)
 
 
 
