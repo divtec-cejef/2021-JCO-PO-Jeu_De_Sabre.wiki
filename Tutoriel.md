@@ -108,8 +108,8 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 
 ![camera vision](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/camera.png?token=AQXDT5EN3PV6TVGCWSBCW63BMRBLA)
 
-6. Dans l'onglet Inspector Appuyez sur **Add Component**.
-7. Sélectionnez ensuite le Component **New Script**.
+6. Dans l'onglet Inspector Appuyer sur **Add Component**.
+7. Sélectionner ensuite le Component **New Script**.
 8. Nommez le "PSMove".
 9. Dans Project, créer un dossier "Plugin".
 10. Téléchargez ensuite le fichier c# suivant : [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip)*
@@ -124,7 +124,7 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 ![Update Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Update.png?token=AQXDT5CMC3MZMRTK6MCKPTLBMRIMI)
 
 
-Vous pouvez dors et déjà retourner dans l'editeur et lancer le jeu
+Vous pouvez dors et déjà retourner dans l'éditeur et lancer le jeu
 
 Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvement et vous pouvez le réinitialiser en appuyant sur la touche R
 
@@ -141,5 +141,13 @@ On peut aussi lui ajouter un component Rigidbody et désactiver la case "Use Gra
 
 ![Inspector Cube](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/InspectorCube.png?token=AQXDT5HQ4O7IBHCDYOR4XATBMRKE2)
 
-Une fois que tout est bon, on peut ajouter un nouveau cube à notre scene
+Une fois que tout est bon, on peut ajouter un nouveau cube à notre scène
+
+1. Ajouter un script à cet objet comme fait précédemment avec le premier cube et nommez le "Collision"
+
+2. Ajoutez les différents Component à ce cube et modifiez sa position afin que son Inspector ressemble à ça
+
+![Collision Cube Inspector](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/CubeCollisionInspector.png?token=AQXDT5G72PO5DNXJAGN3S4TBMUUH4)
+
+
 
