@@ -153,7 +153,16 @@ Dans l'onglet Game, votre scène devrait ressembler à ça :
 
 ![Nouvelle Scene](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/NouvelleScene.png?token=AQXDT5FHTNJC6F77U3OM2JTBMUUOU)
 
-Maintenant, si vous lancez le jeu, le rectangle suivra toujours l'orientation de votre manette et passera à travers le nouveau cube.
+Si vous lancez le jeu, le rectangle suivra toujours l'orientation de votre manette et passera à travers le nouveau cube.
+
+## Changement de couleur de l'objet
+
+Maintenant que nos deux objets on la possibilité de se toucher, il est possible de modifier simplement la couleur de l'objet lorsqu'Unity détecte une collision :
+
+1. Ouvrir le script Collision créé plus tôt
+
+
+
 
 
 
