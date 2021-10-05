@@ -45,9 +45,9 @@ Maintenant que la caméra est correctement configuré, nous pouvons commencer le
 
 Avant toute choses, il vous faudra télécharger les fichiers suivants : 
 
-[FreePIE](https://freepie.software.informer.com/download/?caef5f3)
+[FreePIE](https://freepie.software.informer.com/download/?caef5f3)**
 
-[PSMoveFreepieBridge](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveFreepieBridge.zip)
+[PSMoveFreepieBridge](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveFreepieBridge.zip)***
 
 1. Exécuter freepie.1.8.659.0.msi
 2. Une fois FreePie installé laissez l'éditeur vide en arrière plan
@@ -69,6 +69,26 @@ Après ça si tout c'est bien passé, la manette c'est allumé
 
 Pour vérifier que la manette est trackée, retourner dans "Test Video Feed" comme fait précédemment
 
-Un passant la manette devant la caméra, un rond rouge et un carré blanc devrait apparaitre sur la boule colorée indiquant que la caméra 
+Un passant la manette devant la caméra, un rond rouge et un carré blanc devrait apparaitre sur la boule colorée indiquant que la caméra est en train de tracker la position de la manette
+
+Avant la suite, vérifier que dans le répertoire Document se trouve un fichier "sample.json" et "data.json"
+
+Maintenant que la manette est trackée, vous pouvez retourner sur l'éditeur FreePIE
+
+Dans le fichier précédemment décompressé se trouve un script python, vous pouvez l'ouvrir dans FreePIE l'exécuter
+
+## Déplacement d'un objet sur Unity
+
+Placer un objet dans votre scène Unity puis appliquez-y le script [suivant](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Tracker_1.cs)****
+
+Les valeurs/variables peuvent être modifié pour correspondre au besoin du jeu, ici, pour une distance d'environ 3m50 avec la manette et un décalage d'1 mètre environ (certaine valeur doivent être modifier dans l'éditeur directement et non dans le script)
+
+Si tout est bon, au lancement du jeu, l'objet devrait récupérer la position de la manette dans l'espace, à noter que la position de l'objet, de la camera en jeu où des valeurs devront être modifiés pour correspondre correctement à ce qu'on souhaite.
 
 *https://github.com/pbatard/libwdi/releases/download/b755/zadig-2.6.exe
+
+**https://freepie.software.informer.com/download/?caef5f3
+
+***https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveFreepieBridge.zip
+
+****https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Tracker_1.cs
