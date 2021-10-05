@@ -70,7 +70,7 @@ Afin de tracker la position du PSMove dans l'espace, il est nécessaire d'utilis
 
 Pour permettre à un simple cube sur Unity de suivre le déplacement physique de la manette, il va falloir installer et configurer tout un tas de petit logiciel permettant d'y arriver
 
-# Installation des drivers et test de fonctionnement
+## 4.1 Installation des drivers et test de fonctionnement
 
 Avant toute chose, il va falloir installer les drivers permettant à Windows de reconnaitre la caméra comme un périphérique utilisable, pour cela, il vous faudra installer le logiciel Zadig disponible [ici](https://github.com/pbatard/libwdi/releases/download/b755/zadig-2.6.exe)*
 
@@ -93,7 +93,7 @@ Cliquer sur une des deux puis remplacez son driver actuel par "libusb-win32", si
 
 Une fois cela fait, effectuer la même manipulation avec le deuxième périphérique
 
-## Test de fonctionnement
+### 4.1.1 Test de fonctionnement
 
 Afin de tester si la caméra à été correctement installé, il est nécessaire d'utiliser un logiciel nommé "PSMoveService". Le tutoriel d'installation de se logiciel est disponible au début de [cette page](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel), dans la section "Connecter le PSMove", télécharger le fichier PSMove Service puis suivez le chapitre de "Tester les manettes" jusqu'à l'étape 5: 
 
@@ -107,7 +107,7 @@ Puis sur "Test Video Feed"
 
 Si tout c'est bien passé, vous devriez voir la vision de la caméra en temps réel
 
-# Récupération de la position de la manette
+## 4.2 Récupération de la position de la manette
 
 Maintenant que la caméra est correctement configuré, nous pouvons commencer le tracking des manettes
 
@@ -121,7 +121,7 @@ Avant toute choses, il vous faudra télécharger les fichiers suivants :
 2. Une fois FreePie installé laissez l'éditeur vide en arrière plan
 3. Décompressez "PSMoveFreepieBridge.zip"
 4. Exécutez PSMoveFreepieBridge.exe
-5. Répondez au question dans 
+5. Répondez au question dans l'ordre suivant
 
 - 2 	(Which device type do you want to track)
 	
@@ -145,7 +145,7 @@ Maintenant que la manette est trackée, vous pouvez retourner sur l'éditeur Fre
 
 Dans le fichier précédemment décompressé se trouve un script python, vous pouvez l'ouvrir dans FreePIE l'exécuter
 
-## Déplacement d'un objet sur Unity
+### 4.2.1 Déplacement d'un objet sur Unity
 
 Placer un objet dans votre scène Unity puis appliquez-y le script [suivant](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Tracker_1.cs)****
 
