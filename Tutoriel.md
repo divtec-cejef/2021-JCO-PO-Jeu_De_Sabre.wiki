@@ -85,7 +85,7 @@ Après avoir connecté la manette et vérifié que tout fonctionne correctement,
 
 Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre permettant d'agir sur le _jeu_. Dans ce tutoriel, nous n'allons pas en utiliser beaucoup mais retenez l'emplacement et l'utilité des onglets suivant : 
 
-![Unity Menu](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/UnityBasicMenu.png?token=AQXDT5ADRDVZZCWISSYXFJTBMQ4FM)
+![Unity Menu](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/UnityBasicMenu.png?token=AQXDT5AF6I5T6HY7V3LTZVDBMUVZ2)
 
 * _Scene_ : Sûrement le premier onglet que vous avez remarqué, il se trouve au **centre** de l'éditeur, ce dernier permet d'agir en 3D sur tout les objets contenu dans le jeu.
 * _Hierarchy_ : Il se trouve sur la **gauche** de l'éditeur, il permet notamment de gérer tout ce qui se trouve dans la Scene
@@ -98,26 +98,27 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 2. De nouveau dans la Hierarchy , appuyez sur clique droit  puis nouveau 3D Object et sélectionnez le cube.
 4. Retournez dans la Hierarchy et sélectionnez le cube, modifier sa position à 0, 0, 5 et sa rotation à 0.
 
-![Transform](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Transform.png?token=AQXDT5GAL3D5NBDRR5TZWFDBMRAYC)
+![Transform](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Transform.png?token=AQXDT5B2GPXTG7QGCK4GHNLBMUV6K)
 
 5. Dans l'onglet Inspector, cocher "IsTrigger" dans le composant "Box Collider"
 
-![Box Collider](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Box%20Collider.png?token=AQXDT5ALJBY3CTNM5KLMV3TBMRAOC)
+![Box Collider](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Box%20Collider.png?token=AQXDT5DXCW4YNCPTWZTJMCLBMUV72)
 
 6. Dans l'onglet Game, vous devriez obtenir quelque chose comme ca :
 
-![camera vision](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/camera.png?token=AQXDT5EN3PV6TVGCWSBCW63BMRBLA)
+![camera vision](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/camera.png?token=AQXDT5EUJVPDO6DVZND2RSLBMUWA2)
 
 6. Dans l'onglet Inspector Appuyer sur **Add Component**.
 7. Sélectionner ensuite le Component **New Script**.
 8. Nommez le "PSMove".
 9. Dans Project, créer un dossier "Plugin".
-10. Téléchargez ensuite le fichier c# suivant : [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip)*
+10. Téléchargez ensuite le fichier c# suivant : [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip)*
 11. Décompresser le fichier
 12. Dans le dossier "Plugin", placer les deux fichier DLL téléchargé plus tôt
 13. Dans Assets, placer le fichier "PSMoveAPI.cs"
 14. Ouvrir le fichier "PSMove" créé plus tôt et supprimer les deux fonctions de base
-15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW)** à l'intérieur de la classe, vous devriez obtenir quelque chose comme ça :
+15. Copier le code contenu dans 
+15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW)** à l'intérieur de la classe
 
 ![Awake Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Awake.png?token=AQXDT5EJWSIS5G2XK3UIAJDBMRIMQ)
 
@@ -159,7 +160,10 @@ Si vous lancez le jeu, le rectangle suivra toujours l'orientation de votre manet
 
 Maintenant que nos deux objets on la possibilité de se toucher, il est possible de modifier simplement la couleur de l'objet lorsqu'Unity détecte une collision :
 
-1. Ouvrir le script Collision créé plus tôt
+1. Ouvrir le script Collision créé plus tôt et copiez-y [ce code](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Collision.cs)
+
+Si vous retournez sur Unity, lorsque les deux objets vont entrer en collision, le cube devrait changer de couleur et revenir à la normal lors de la sortie
+
 
 
 
