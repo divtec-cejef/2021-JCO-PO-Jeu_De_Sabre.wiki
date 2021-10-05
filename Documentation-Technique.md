@@ -133,7 +133,7 @@ Création d'un effet à partir de `ParticleSystem`
 
 L'effet s'applique quand les joueurs sont en parade.
 Il est composé de `FX_GlowSpot_01` et `FX_Hexagon_01` de l'Asset **PolygonParticleFX**.
-Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1, ils s'afficheront en bleu, et
+Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1, ils sont en bleu, et en rouge pour le joueur 2.
 
 ## Effet de trainé
 Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et une rouge pour le joueur 2. 
