@@ -77,6 +77,19 @@ Délimiter une zone de combat et empêcher les joueurs d'y sortir grâce à un s
 Appliquer des composant "collider" au sabres et aux personnages
 Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
 
+## Collision entre un sabre et un joueur
+Quand un joueur entre en collision avec un sabre il va effectué un déplacement pour les deux joueurs selon  le sens du coup qu'il a été porter
+_Exemple : coup reçu sur le flan gauche du joueur 2 déplacement des deux joueur à droite_
+Pour faire ceci nous créons via le script `CollisionPlayer.cs` 2 hitbox par joueur,une sur chaque côté du joueur
+
+![Visualisation des Hitbox créé par le script](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TypeColision.jpg?token=AQXDUA2OKRYLH3WMOVICV4TBMRH6S)
+
+Quand le sabre entre dans le collider du joueur, le scripts va vérifier si un des côté est touché déplacera les joueurs en fonction  du coup si aucun des deux côté n'a été touché alors le joueur touché reculera.
+
+_les valeurs de déplacement sont aléatoire (l'angle de rotation, la vitesse de déplacement, etc...)_
+
+## Collision Arène
+Quand les joueurs se déplace dans le jeu, il est possible qu'il  arrive au bord de l'arène. Pour évité que les joueurs sorte de l'arène nous avons rajouté une box de collision qui vérifie si les joueurs sont toujours dans l'arène. Vous pouvez retrouvé ce code dans le script `CollisionArene.cs` 
 
 # Animations des personnages
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Animator.png?token=AQXDUA2OWEKYZCSOQZ4XGIDBMRCF4)
@@ -108,12 +121,6 @@ L'effet s'applique, quand les joueurs sont en parade.
 Il est composé des deux effets de l'Asset **PolygonParticleFX** soit `FX_GlowSpot_01` et `FX_Hexagon_01`.
 Les effets sont créée et détruit par le script `Parade.cs` les effet sont bleu pour le joueur 1 et rouge pour le joueur 2.
 
-### FX_Hexagon_01
-![image de l'effet FX_Hexagon_01](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/FX_Hexagon_01.jpg?token=AQXDUAYAAWN7BH4FOTI2GITBMRBJC)
-
-### FX_GlowSpot_01
-![image de l'effet FX_GlowSpot_01](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/FX_GlowSpot_01.jpg?token=AQXDUA2W4Z22EMTQHMMJDR3BMRBL4)
-
 ## Effet de trainé
 Les sabres ont chaque un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et rouge pour le joueur 2. 
 
@@ -122,16 +129,16 @@ Les sabres ont chaque un effet de trainé quand ils se déplacent. une trainé d
 
 # Effets sur les joueurs
 
-## Effet de Stun 
+## Effet de stun
 L'effet de stun est un effet qui apparait quand un joueur est étourdit soit par une parade ou quand il perd le round.
 
 la particule de l'effet est `etoile.png` les particules tourne au tour de la tête du joueurs
 
 ![Effet de stun](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Stun.jpg?token=AQXDUA7C6YMCTHRN2XGJTXLBMQ7DW)
 
-## Effet de Exhausted
+## Effet de exhausted 
 
-L'effet de stun apparait quand le joueur n'a plus d'énergie.
+L'effet de exhausted apparait quand le joueur n'a plus d'énergie.
 la particule de l'effet est `goute.png` les particules tombent devant le visage du joueurs
 
 ![Effet d'exhausted](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Exhausted.jpg?token=AQXDUA67N2OSUMMBAWT63ITBMQ7ZW)
