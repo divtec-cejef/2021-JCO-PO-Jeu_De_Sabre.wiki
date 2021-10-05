@@ -74,10 +74,11 @@ Délimiter une zone de combat et empêcher les joueurs d'y sortir grâce à un s
 
 # Collision
 
-Appliquer des composants "capsule collider" aux sabres et aux personnages
-Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
+Appliquer des composants "capsule collider" aux sabres et aux personnages.
 
 ## Collision entre un sabre et un joueur
+
+Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
 
 Lorsqu'un sabre entre en collision avec son adversaire, il va lancer un script qui, suivant la direction du coup, va faire déplacer les deux joueurs.
 
@@ -110,7 +111,7 @@ Chaque animation est déclenché via un booléen.
 Exemple : `isSlideWalkRight`.
 
 ## Déplacement
-Durant une partie, les joueurs ce déplace sur l'arène. Pour dynamiser le gameplay nous avons utilisé des animations de déplacements de [Mixamo](https://www.mixamo.com/). Nous utilisons quatre animations pour les déplacements :  avant, arrière, gauche et droite. Elles sont activés et désactivés par les booléens énoncés plutôt, via le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active les animations des deux joueurs selon le type d'attaque en cours.
+Durant une partie, les joueurs se déplace sur l'arène. Pour dynamiser le gameplay nous avons utilisé des animations de déplacements de [Mixamo](https://www.mixamo.com/). Nous utilisons quatre animations pour les déplacements :  avant, arrière, gauche et droite. Elles sont activés et désactivés par les booléens énoncés plutôt, via le script `AttackMouvement`. On y retrouve la fonction `DisableAnimation()` qui désactive toutes les animations de déplacements et `SetAnimation()` qui active les animations des deux joueurs selon le type d'attaque en cours.
 
 _lien du site Mixamo : https://www.mixamo.com/_
 
