@@ -74,22 +74,26 @@ Délimiter une zone de combat et empêcher les joueurs d'y sortir grâce à un s
 
 # Collision
 
-Appliquer des composant "collider" au sabres et aux personnages
+Appliquer des composants "capsule collider" aux sabres et aux personnages
 Incrémenter les points lorsqu'un sabre rentre en collision avec son adversaire grâce à ce script : 
 
 ## Collision entre un sabre et un joueur
-Quand un joueur entre en collision avec un sabre il va effectué un déplacement pour les deux joueurs selon  le sens du coup qu'il a été porter
-_Exemple : coup reçu sur le flan gauche du joueur 2 déplacement des deux joueur à droite_
-Pour faire ceci nous créons via le script `CollisionPlayer.cs` 2 hitbox par joueur,une sur chaque côté du joueur
 
-![Visualisation des Hitbox créé par le script](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TypeColision.jpg?token=AQXDUA2OKRYLH3WMOVICV4TBMRH6S)
+Lorsqu'un sabre entre en collision avec son adversaire, il va lancer un script qui, suivant la direction du coup, va faire déplacer les deux joueurs.
 
-Quand le sabre entre dans le collider du joueur, le scripts va vérifier si un des côté est touché déplacera les joueurs en fonction  du coup si aucun des deux côté n'a été touché alors le joueur touché reculera.
+_Exemple : Si il opère une attaque par le flanc droit, les deux joueurs se déplaceront sur leur droite._
 
-_les valeurs de déplacement sont aléatoire (l'angle de rotation, la vitesse de déplacement, etc...)_
+Pour faire ceci nous créons via le script `CollisionPlayer.cs` deux hitbox sur les côtés des joueurs.
+
+![Visualisation des Hitbox créées par le script](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TypeColision.jpg?token=AQXDUA2OKRYLH3WMOVICV4TBMRH6S)
+
+Lorsque le sabre entre dans le collider du joueur, le script va vérifier si l'un des côtés est touchés, il déplacera les joueurs en fonction du coup. Si aucun des deux côtés n'a été touché alors l'adversaire reculera et nous avancerons.
+
+_les valeurs de déplacement sont aléatoires (l'angle de rotation, la vitesse de déplacement, etc...)_
 
 ## Collision Arène
-Quand les joueurs se déplace dans le jeu, il est possible qu'il  arrive au bord de l'arène. Pour évité que les joueurs sorte de l'arène nous avons rajouté une box de collision qui vérifie si les joueurs sont toujours dans l'arène. Vous pouvez retrouvé ce code dans le script `CollisionArene.cs` 
+
+Lorsqu'un joueur sort de l'arène de combat, il rentre en contact avec un 'trigger' entourant la zone. Alors, le script `CollisionArene.cs` permettant de les téléporter au centre est exécuté.
 
 # Animations des personnages
 ![](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Animator.png?token=AQXDUA2OWEKYZCSOQZ4XGIDBMRCF4)
