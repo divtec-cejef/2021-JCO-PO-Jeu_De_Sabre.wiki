@@ -1,6 +1,6 @@
 
 # Implémentation des PS Move
-Pour connecté les manettes à votre poste, suivez la procédure du chapitre [Connecter le PS Move](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#connecter-le-psmove)* dans le **Tutoriel**.
+Pour connecter les manettes à votre poste, suivez la procédure du chapitre [Connecter le PS Move](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#connecter-le-psmove)* dans le **Tutoriel**.
 
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#connecter-le-psmove
 
