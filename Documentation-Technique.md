@@ -95,7 +95,7 @@ _Exemple : Si il opère une attaque par le flanc droit, les deux joueurs se dép
 
 Pour faire ceci nous créons via le script `CollisionPlayer.cs` deux hitbox sur les côtés des joueurs.
 
-![Visualisation des Hitbox créées par le script](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TypeColision.jpg?token=AQXDUA2OKRYLH3WMOVICV4TBMRH6S)
+![Visualisation des Hitbox créées par le script](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/TypeColision.jpg)
 
 Lorsque le sabre entre dans le collider du joueur, le script va vérifier si l'un des côtés est touchés, il déplacera les joueurs en fonction du coup. Si aucun des deux côtés n'a été touché alors l'adversaire reculera et nous avancerons.
 
