@@ -47,9 +47,22 @@ Importer le projet Unity récupérer plus tôt sur GitHub
 *https://desktop.github.com/
 
 
-
 # 3. Implémentation des PS Move
 Pour connecter les manettes à votre poste, suivez la procédure du chapitre [Connecter le PS Move](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#connecter-le-psmove)* dans le **Tutoriel**.
+
+## 3.1 Orientation d'un PS Move dans Unity
+Pour pouvoir utiliser les valeurs renvoyé par le gyroscope du ps move sur Unity vous devez utiliser le code du script [PSMove.cs](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/PSMove.cs)* Celui-ci récupère les valeurs du PS Move via des fonctions de l'API [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip)**.
+
+_Vous retrouverez plus d'information dans le **Tutoriel** au chapitre [Orientation d'un objet](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#orientation-dun-objet)_***.
+
+*https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/PSMove.cs
+
+**https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip
+
+***https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#orientation-dun-objet
+
+### 3.1.1 Implémentation des sabres sur Unity
+Vous pouvez retrouver le sabres (SM_Wep_Odachi_01) utilisé dans le jeu dans l'asset **POLYGON Samurai**.
 
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#connecter-le-psmove
 # 4. Implémentation de la PS Eye
@@ -147,21 +160,6 @@ Si tout est bon, au lancement du jeu, l'objet devrait récupérer la position de
 ***https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveFreepieBridge.zip
 
 ****https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Tracker_1.cs
-
-## 4.1 Orientation d'un PS Move dans Unity
-Pour pouvoir utiliser les valeurs renvoyé par le gyroscope du ps move sur Unity vous devez utiliser le code du script [PSMove.cs](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/PSMove.cs)* Celui-ci récupère les valeurs du PS Move via des fonctions de l'API [PSMoveAPI](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip)**.
-
-_Vous retrouverez plus d'information dans le **Tutoriel** au chapitre [Orientation d'un objet](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#orientation-dun-objet)_***.
-
-*https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/PSMove.cs
-
-**https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveAPI.zip
-
-***https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel#orientation-dun-objet
-
-### 4.1.1 Implémentation des sabres sur Unity
-Vous pouvez retrouver le sabres (SM_Wep_Odachi_01) utilisé dans le jeu dans l'asset **POLYGON Samurai**.
-
 
 # 5. Liaison a la base de données
 Le code de ce fichier permet de récupérer dans la base de données le nom et la couleur du joueur à partir de l'ID. 
