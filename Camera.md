@@ -65,4 +65,10 @@ Avant toute choses, il vous faudra télécharger les fichiers suivants :
 	
 - -1 	(For virtual controllers, which axis corresponds to the trigger (-1 for default))
 
+Après ça si tout c'est bien passé, la manette c'est allumé 
+
+Pour vérifier que la manette est trackée, retourner dans "Test Video Feed" comme fait précédemment
+
+Un passant la manette devant la caméra, un rond rouge et un carré blanc devrait apparaitre sur la boule colorée indiquant que la caméra 
+
 *https://github.com/pbatard/libwdi/releases/download/b755/zadig-2.6.exe
