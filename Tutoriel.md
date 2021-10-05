@@ -1,4 +1,4 @@
-# Matériel/Logiciel nécessaire 
+# 1. Matériel/Logiciel nécessaire 
 * Une manette PSMove
 * Une caméra
 * Une chargeur PSMove
@@ -13,7 +13,7 @@
 
 ***
 
-# Installer Unity
+# 2. Installer Unity
 Suivi le tuto ci-joint :
 
 - Installer **UnityHub** a partir du [site web d'Unity](https://unity3d.com/fr/get-unity/download)*
@@ -29,7 +29,7 @@ Suivi le tuto ci-joint :
 
 ***
 
-# Connecter le PSMove
+# 3. Connecter le PSMove
 
 Télécharger le fichier [PSMove API](https://github.com/thp/psmoveapi/releases/download/4.0.8/psmoveapi-4.0.8-windows-msvc2017-x64.zip)*
 
@@ -37,7 +37,7 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 
 ***
 
-## Appairer les manettes : 
+## 3.1 Appairer les manettes : 
 1. Décompresser le fichier _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
 2. Se rendre dans le répertoire **lib** de _psmoveapi-4.0.8-windows-msvc2017-x64.zip_ et copier tout son contenu
 3. Coller tout les fichiers dans le répertoire **bin** de _psmoveapi-4.0.8-windows-msvc2017-x64.zip_
@@ -54,7 +54,7 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 
 ***
 
-## Tester les manettes 
+## 3.2 Tester les manettes 
 1. Décompresser le fichier _PSMoveService_0.9_alpha9.0.1.zip_
 2. Se rendre dans le répertoire bin de _PSMoveService_0.9_alpha9.0.1_
 3. Executer **PSMoveServiceAdmin.exe**
@@ -72,16 +72,16 @@ Si tout fonctionne bien, la partie suivante peut commencer
 
 ***
 
-# Orientation du sabre sur Unity
+# 4. Orientation du sabre sur Unity
 
 Après avoir connecté la manette et vérifié que tout fonctionne correctement, la partie sur le déplacement du sabre peut commencer
 
-## Création du projet
+## 4.1 Création du projet
 
 1. Lancer Unity Hub
 2. Créer un nouveau projet 3D en utilisant la version d'Unity précédemment installé
 
-## Informations de bases
+## 4.2 Informations de bases
 
 Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre permettant d'agir sur le _jeu_. Dans ce tutoriel, nous n'allons pas en utiliser beaucoup mais retenez l'emplacement et l'utilité des onglets suivant : 
 
@@ -92,7 +92,7 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 * _Inspector_ : Il se trouve sur la **droite** de l'éditeur. Par défaut il est vide, mais dès lors qu'un objet est sélectionné, il affiche tout un tas d'information le concernant.
 * _Project_ : Il se trouve en **bas** de l'éditeur. Il est utilisé pour gérer les fichiers liés au projet et son arborescence
 
-## Orientation d'un objet
+## 4.3 Orientation d'un objet
 
 1. Dans Hierarchy, sélectionez Main Camera, et dans l'inspecteur, modifier sa position et sa rotation à 0.
 2. De nouveau dans la Hierarchy , appuyez sur clique droit  puis nouveau 3D Object et sélectionnez le cube.
@@ -132,7 +132,7 @@ Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvemen
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
 **https://pastebin.com/EGMt6hGW
 
-# Détection d'une collision
+# 5. Détection d'une collision
 
 Maintenant que notre cube tourne comme on le souhaite, vous pouvez le sélectionner et modifier ces proportions comme suit : 
 
@@ -156,7 +156,7 @@ Dans l'onglet Game, votre scène devrait ressembler à ça :
 
 Si vous lancez le jeu, le rectangle suivra toujours l'orientation de votre manette et passera à travers le nouveau cube.
 
-## Changement de couleur de l'objet
+## 5.1 Changement de couleur de l'objet
 
 Maintenant que nos deux objets on la possibilité de se toucher, il est possible de modifier simplement la couleur de l'objet lorsqu'Unity détecte une collision :
 
