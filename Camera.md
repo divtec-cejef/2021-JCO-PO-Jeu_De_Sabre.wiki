@@ -8,11 +8,22 @@ Avant toute chose, il va falloir installer les drivers permettant à Windows de 
 
 Une fois le logiciel télécharger vous pouvez l'exécuter et tomberez sur une fenêtre semblable à celle-ci 
 
-[image]
+![ZadigBasic](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/Zadig1.png?token=AQXDT5GA3TQ2OWJVC322CLDBMUZE6)
 
 Si comme moi rien ne s'affiche dans la liste déroulante, ouvrez l'onglet Options et cliquez sur List All Devices : 
 
-[image]
+![All Devices Menu](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/ZadigAllDevice.png?token=AQXDT5CPHNXP43O6VIXRIOTBMUZGM)
+
+Si votre caméra est branchée, vous devriez voire apparaître deux lignes ressemblant à ca : 
+
+![Interface 0](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/ZadigCameraList.png?token=AQXDT5HUR3LZO4VOBD2JXFTBMUZHW)
+![Interface 1](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/ZadigCameraList2.png?token=AQXDT5FSAKJEYICP7GNPQGLBMUZJI)
+
+Cliquer sur une des deux puis remplacez son driver actuel par "libusb-win32", si le driver n'apparait pas, essayez de redémarrer l'ordinateur et de rebrancher la caméra
+
+Une fois cela fait, effectuer la même manipulation avec le deuxième périphérique
+
+
 
 
 
