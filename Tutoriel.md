@@ -131,7 +131,7 @@ Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvemen
 *https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Image/PSMoveAPI.zip
 **https://pastebin.com/EGMt6hGW
 
-## Détection d'une collision
+# Détection d'une collision
 
 Maintenant que notre cube tourne comme on le souhaite, vous pouvez le sélectionner et modifier ces proportions comme suit : 
 
