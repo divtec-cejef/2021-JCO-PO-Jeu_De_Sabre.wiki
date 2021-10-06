@@ -225,14 +225,14 @@ Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé d
 
 ### 7.2.1 Effet d'étourdissement 
 L'effet d'étourdissement est un effet qui apparait quand un joueur est étourdit par la collision de son sabre à une parade. Il apparait également sur le joueur défait a la fin des rounds.
-la particule de l'effet est `etoile.png`. les particules tournent au tour de la tête du joueur.
+le sprite utilisé pour cet effet est `etoile.png`. Il est utilisé pour visualiser les particules tournent au tour de la tête du joueur.
 
 ![Effet de stun](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Stun.jpg)
 
 ### 7.2.2 Effet de fatigue
 
 L'effet de fatigue apparait quand le joueur n'a plus d'énergie.
-la particule de l'effet est `goute.png`. Les particules tombent devant le visage du joueur
+le sprite utilisé pour cet effet est `goute.png`. Il est utilisé pour visualiser les particules tombent devant le visage du joueur
 
 ![Effet d'exhausted](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Exhausted.jpg)
 
