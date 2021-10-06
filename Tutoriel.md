@@ -10,6 +10,7 @@
 * Un clavier
 * Une souris
 * Une connexion à Internet
+* Unity 2020.3.7f1
 
 ***
 
