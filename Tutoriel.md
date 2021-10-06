@@ -25,7 +25,7 @@ Suivi le tuto ci-joint :
 
      Depuis l'onglet **Installs**, cliquer sur **ADD** et installer la version _Unity 2020.3.7f1 (LTS)_
 
-### 2.2 Rider
+## 2.2 Rider
 Sur Unity, nous avons utilisé l’IDE Rider à la place de Visual Studio.
 Pour utiliser Rider, commencez par le télécharger sur la page web [suivante](https://www.jetbrains.com/rider/download/#section=windows)**:
 
