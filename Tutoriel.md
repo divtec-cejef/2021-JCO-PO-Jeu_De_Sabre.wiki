@@ -27,7 +27,7 @@ Suivi le tuto ci-joint :
 
 ### 2.2 Rider
 Sur Unity, nous avons utilisé l’IDE Rider à la place de Visual Studio.
-Pour utiliser Rider, commencez par le télécharger sur la page web suivante : [https://www.jetbrains.com/rider/download/#section=windows](https://www.jetbrains.com/rider/download/#section=windows)
+Pour utiliser Rider, commencez par le télécharger sur la page web [suivante](https://www.jetbrains.com/rider/download/#section=windows)**:
 
 Téléchargez-le en **.exe** et enregistrez le dans _**Téléchargements**_.
 
@@ -35,17 +35,7 @@ Ensuite, rendez-vous sur Unity.
 Dans l’entête de l’application, allez sur le menu contextuel **Edit**. Vers le fond du menu, allez dans **Preferences**. Un menu va s’ouvrir. Dans ce menu, allez dans **External Tools**. Dans cette section vous trouverez **External Script Editor**. Initialement, Visual Studio devrait être sélectionné. En ayant téléchargé Rider, si vous déroulez la liste, il apparaîtra et vous pourrez le sélectionner afin de développer en C# avec Rider.
 
 *https://unity3d.com/fr/get-unity/download
-
-***
-
-### 1.3.2 Rider
-Sur Unity, nous avons utilisé l’IDE Rider à la place de Visual Studio.
-Pour utiliser Rider, commencez par le télécharger sur la page web suivante : [https://www.jetbrains.com/rider/download/#section=windows](https://www.jetbrains.com/rider/download/#section=windows)
-
-Téléchargez-le en **.exe** et enregistrez le dans _**Téléchargements**_.
-
-Ensuite, rendez-vous sur Unity.
-Dans l’entête de l’application, allez sur le menu contextuel **Edit**. Vers le fond du menu, allez dans **Preferences**. Un menu va s’ouvrir. Dans ce menu, allez dans **External Tools**. Dans cette section vous trouverez **External Script Editor**. Initialement, Visual Studio devrait être sélectionné. En ayant téléchargé Rider, si vous déroulez la liste, il apparaîtra et vous pourrez le sélectionner afin de développer en C# avec Rider.
+**https://www.jetbrains.com/rider/download/#section=windows
 
 # 3. Connecter le PSMove
 
