@@ -9,12 +9,12 @@
 * Un écran
 * Un clavier
 * Une souris
-* Une connexion à Internet
-* Unity 2020.3.7f1
+* Une connexion à Internet grâce à une passerelle et non sur le réseau de l'école
 
 ***
 
-# 2. Installer Unity
+# 2. Installation logiciels
+## 2.1 Unity
 Suivi le tuto ci-joint :
 
 - Installer **UnityHub** a partir du [site web d'Unity](https://unity3d.com/fr/get-unity/download)*
@@ -25,10 +25,27 @@ Suivi le tuto ci-joint :
 
      Depuis l'onglet **Installs**, cliquer sur **ADD** et installer la version _Unity 2020.3.7f1 (LTS)_
 
+### 2.2 Rider
+Sur Unity, nous avons utilisé l’IDE Rider à la place de Visual Studio.
+Pour utiliser Rider, commencez par le télécharger sur la page web suivante : [https://www.jetbrains.com/rider/download/#section=windows](https://www.jetbrains.com/rider/download/#section=windows)
+
+Téléchargez-le en **.exe** et enregistrez le dans _**Téléchargements**_.
+
+Ensuite, rendez-vous sur Unity.
+Dans l’entête de l’application, allez sur le menu contextuel **Edit**. Vers le fond du menu, allez dans **Preferences**. Un menu va s’ouvrir. Dans ce menu, allez dans **External Tools**. Dans cette section vous trouverez **External Script Editor**. Initialement, Visual Studio devrait être sélectionné. En ayant téléchargé Rider, si vous déroulez la liste, il apparaîtra et vous pourrez le sélectionner afin de développer en C# avec Rider.
 
 *https://unity3d.com/fr/get-unity/download
 
 ***
+
+### 1.3.2 Rider
+Sur Unity, nous avons utilisé l’IDE Rider à la place de Visual Studio.
+Pour utiliser Rider, commencez par le télécharger sur la page web suivante : [https://www.jetbrains.com/rider/download/#section=windows](https://www.jetbrains.com/rider/download/#section=windows)
+
+Téléchargez-le en **.exe** et enregistrez le dans _**Téléchargements**_.
+
+Ensuite, rendez-vous sur Unity.
+Dans l’entête de l’application, allez sur le menu contextuel **Edit**. Vers le fond du menu, allez dans **Preferences**. Un menu va s’ouvrir. Dans ce menu, allez dans **External Tools**. Dans cette section vous trouverez **External Script Editor**. Initialement, Visual Studio devrait être sélectionné. En ayant téléchargé Rider, si vous déroulez la liste, il apparaîtra et vous pourrez le sélectionner afin de développer en C# avec Rider.
 
 # 3. Connecter le PSMove
 
