@@ -125,13 +125,7 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 12. Dans le dossier "Plugin", placer les deux fichier DLL téléchargé plus tôt
 13. Dans Assets, placer le fichier "PSMoveAPI.cs"
 14. Ouvrir le fichier "PSMove" créé plus tôt et supprimer les deux fonctions de base
-15. Copier le code contenu dans 
 15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW)** à l'intérieur de la classe
-
-![Awake Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Awake.png?token=AQXDT5EJWSIS5G2XK3UIAJDBMRIMQ)
-
-![Update Function](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/Update.png?token=AQXDT5CMC3MZMRTK6MCKPTLBMRIMI)
-
 
 Vous pouvez dors et déjà retourner dans l'éditeur et lancer le jeu
 
@@ -148,7 +142,7 @@ Maintenant que notre cube tourne comme on le souhaite, vous pouvez le sélection
 
 On peut aussi lui ajouter un component Rigidbody et désactiver la case "Use Gravity", après ça l'Inspector de notre cube devrait ressembler à ça : 
 
-![Inspector Cube](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/InspectorCube.png?token=AQXDT5HQ4O7IBHCDYOR4XATBMRKE2)
+![Inspector Cube](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TransformSabre.png?token=AQXDT5CW7VEL2PFOKOKL5ETBM23JQ)
 
 Une fois que tout est bon, on peut ajouter un nouveau cube à notre scène
 
