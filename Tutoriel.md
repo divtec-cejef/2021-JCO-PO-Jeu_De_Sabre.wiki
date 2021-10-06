@@ -138,11 +138,11 @@ Si tout c'est bien passé, en tournant la manette le cube va suivre son mouvemen
 
 Maintenant que notre cube tourne comme on le souhaite, vous pouvez le sélectionner et modifier ces proportions comme suit : 
 
-![Nouvelle proportion](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Image/TransformSabre.png?token=AQXDT5EM7TGZ3FHCXXRSVU3BMRJMQ)
+![Nouvelle proportion](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TransformSabre.png?token=AQXDT5AV7Z7DEYDBPFRPQMTBM23RY)
 
 On peut aussi lui ajouter un component Rigidbody et désactiver la case "Use Gravity", après ça l'Inspector de notre cube devrait ressembler à ça : 
 
-![Inspector Cube](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/TransformSabre.png?token=AQXDT5CW7VEL2PFOKOKL5ETBM23JQ)
+![Inspector Cube](https://raw.githubusercontent.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/Tutoriel/InspectorCube.png?token=AQXDT5BINT5M2YXE4RCBTQTBM23QQ)
 
 Une fois que tout est bon, on peut ajouter un nouveau cube à notre scène
 
