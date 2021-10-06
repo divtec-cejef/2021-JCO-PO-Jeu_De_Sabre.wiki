@@ -1,6 +1,5 @@
 # 1. Matériel/Logiciel nécessaire 
 * Une manette PSMove
-* Une caméra
 * Une chargeur PSMove
 * Un câble Mini-USB
 * Un ordinateur 
