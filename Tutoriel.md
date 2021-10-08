@@ -20,9 +20,13 @@ Suivi le tuto ci-joint :
 
 - Activer la licence
 
-- Installer l'editeur Unity 
+Une fois UnityHub installé, se rendre dans _Installs_ puis installer la version _Unity 2020.3.7f1 (LTS)_
 
-     Depuis l'onglet **Installs**, cliquer sur **ADD** et installer la version _Unity 2020.3.7f1 (LTS)_
+Si la version d'apparaît pas, il est possible de la télécharger depuis les [archives d'Unity](https://unity3d.com/get-unity/download/archive)** puis de l'ajouter manuellement
+
+*https://unity3d.com/fr/get-unity/download
+
+**https://unity3d.com/get-unity/download/archive
 
 ## 2.2 Rider
 Sur Unity, nous avons utilisé l’IDE Rider à la place de Visual Studio.
