@@ -204,37 +204,5 @@ Durant une partie, les joueurs se déplace sur l'arène. Pour dynamiser le gamep
 
 _lien du site Mixamo : https://www.mixamo.com/_
 
-# 7. Implémentation d'effet
-Création d'un effet à partir de `ParticleSystem` 
-
-## 7.1 Effets sur les sabres
-
-### 7.1.1 Effet de Parade
-
-L'effet s'applique quand les joueurs sont en parade.
-Il est composé de `FX_GlowSpot_01` et `FX_Hexagon_01` de l'Asset **PolygonParticleFX**.
-Les effets sont créées et détruit par le script `Parade.cs`. Pour le joueur 1, ils sont en bleu, et en rouge pour le joueur 2.
-
-### 7.1.2 Effet de trainé
-Les sabres ont chacun un effet de trainé quand ils se déplacent. une trainé de couleur bleu pour le joueur 1 et une rouge pour le joueur 2. 
-
-![Exemple de trainé de sabre](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/TraineDeSabre.jpg)
-
-
-## 7.2. Effets sur les joueurs
-
-### 7.2.1 Effet d'étourdissement 
-L'effet d'étourdissement est un effet qui apparait quand un joueur est étourdit par la collision de son sabre à une parade. Il apparait également sur le joueur défait a la fin des rounds.
-le sprite utilisé pour cet effet est `etoile.png`. Il est utilisé pour visualiser les particules tournent au tour de la tête du joueur.
-
-![Effet de stun](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Stun.jpg)
-
-### 7.2.2 Effet de fatigue
-
-L'effet de fatigue apparait quand le joueur n'a plus d'énergie.
-le sprite utilisé pour cet effet est `goute.png`. Il est utilisé pour visualiser les particules tombent devant le visage du joueur
-
-![Effet d'exhausted](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Exhausted.jpg)
-
 
 
