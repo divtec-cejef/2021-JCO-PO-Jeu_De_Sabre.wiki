@@ -69,7 +69,7 @@ Télécharger le fichier [PSMove Service](https://github.com/psmoveservice/PSMov
 1. Décompresser le fichier _PSMoveService_0.9_alpha9.0.1.zip_
 2. Se rendre dans le répertoire bin de _PSMoveService_0.9_alpha9.0.1_
 3. Executer **PSMoveServiceAdmin.exe**
-4. Executer **PSMoveConfigTool**
+4. Executer **PSMoveConfigTool.exe**
 5. Dans la fenêtre qui vient d'apparaitre, cliquer sur Connect
 6. Pour tester le fonctionnement de la manette, cliquer sur Controller Settings. Si la manette n'apparait pas, redémarrer l'ordinateur et réessayer. Si elle n'apparait toujours pas, rendez-vous dans les paramètres bluetooth, supprimez le périphérique _Motion Controller_ puis recommencer l'étape d'appairage des manettes.
 7. Cliquer sur Controller Tests
