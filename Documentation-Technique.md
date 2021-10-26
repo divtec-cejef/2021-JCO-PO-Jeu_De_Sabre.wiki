@@ -117,7 +117,7 @@ Avant toute choses, il vous faudra télécharger les fichiers suivants :
 
 [PSMoveFreepieBridge](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/raw/Tutoriel/PSMoveFreepieBridge.zip)***
 
-1. Exécuter freepie.1.8.659.0.msi
+1. Exécuter freepie.1.8.569.0.msi
 2. Une fois FreePie installé laissez l'éditeur vide en arrière plan
 3. Décompressez "PSMoveFreepieBridge.zip"
 4. Exécutez PSMoveFreepieBridge.exe
