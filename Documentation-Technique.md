@@ -1,6 +1,5 @@
 # ATTENTION !
-## Dans le cas ou vous êtes ici pour contrôler la documentation technique de ce projet, vous êtes au mauvais endroit, cette documentation s'adresse à un projet déjà existant dans lequel on souhaite intégrer des fonctionnalités supplémentaires, veuillez vous rendre à la page suivante 
-[Tutoriel](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel)
+## Dans le cas ou vous êtes ici pour contrôler la documentation technique de ce projet, vous êtes au mauvais endroit, cette documentation s'adresse à un projet déjà existant dans lequel on souhaite intégrer des fonctionnalités supplémentaires, veuillez vous rendre à la page suivante [Tutoriel](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/wiki/Tutoriel)
 
 # 1. Matériel/Logiciel nécessaire 
 * Une camera PS Eye
