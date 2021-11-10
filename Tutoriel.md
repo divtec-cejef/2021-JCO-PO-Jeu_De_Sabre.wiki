@@ -129,6 +129,7 @@ Une fois dans l'éditeur **Unity**, on y trouve beaucoup d'onglet et de fenêtre
 13. Dans Assets, placer le fichier "PSMoveAPI.cs"
 14. Ouvrir le fichier "PSMove" créé plus tôt et supprimer les deux fonctions de base
 15. Copier le code à [cette adresse](https://pastebin.com/EGMt6hGW)** à l'intérieur de la classe
+16. Ajouter `using System;` tout en haut du fichier si il n'y est pas déjà. 
 
 Vous pouvez dors et déjà retourner dans l'éditeur et lancer le jeu
 
@@ -165,7 +166,7 @@ Si vous lancez le jeu, le rectangle suivra toujours l'orientation de votre manet
 
 Maintenant que nos deux objets on la possibilité de se toucher, il est possible de modifier simplement la couleur de l'objet lorsqu'Unity détecte une collision :
 
-1. Ouvrir le script Collision créé plus tôt et copiez-y [ce code](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Collision.cs)
+1. Ouvrir le script Collision créé plus tôt et remplacer le avec [ce code](https://github.com/divtec-cejef/2021-JCO-PO-Jeu_De_Sabre/blob/Tutoriel/Collision.cs)
 
 Si vous retournez sur Unity, lorsque les deux objets vont entrer en collision, le cube devrait changer de couleur et revenir à la normal lors de la sortie
 
